@@ -1,0 +1,89 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.search {
+  margin-bottom:40px;
+}
+
+.search .error-msg {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  padding-left:20px;
+  font-size:.875rem;
+  position:relative;
+}
+
+.search .error-msg:before {
+  content:"";
+  background-color:#0000;
+  background-image:url("data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M8%2014C11.3137%2014%2014%2011.3137%2014%208C14%204.68629%2011.3137%202%208%202C4.68629%202%202%204.68629%202%208C2%2011.3137%204.68629%2014%208%2014Z'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%205V8.5'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%2011.5C8.41421%2011.5%208.75%2011.1642%208.75%2010.75C8.75%2010.3358%208.41421%2010%208%2010C7.58579%2010%207.25%2010.3358%207.25%2010.75C7.25%2011.1642%207.58579%2011.5%208%2011.5Z'%20fill='%23D50000'/%3e%3c/svg%3e");
+  background-repeat:no-repeat;
+  background-size:100%;
+  width:16px;
+  height:16px;
+  display:inline-block;
+  position:absolute;
+  top:0;
+  left:0;
+}
+
+.search .search-error {
+  border-color:var(--nitro-form-error-red-70-base)!important;
+}
+
+.search .search-container {
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  display:flex;
+}
+
+.search .search-container .nitro-ui__SearchBar-module__page {
+  border-radius:inherit;
+  border:none;
+  border-bottom:1.5px solid var(--nitro-form-grey-50);
+  width:430px;
+  padding-left:0;
+  padding-right:0;
+}
+
+.search .search-container label {
+  color:var(--nitro-form-blue-dark-2-90);
+  background:0 0;
+  border:none;
+  outline:none;
+  width:35%;
+  margin-top:0;
+  padding:.6rem 0 0;
+  font-size:.875rem;
+  font-weight:500;
+  display:block;
+}
+
+.search .search-container .nitro-ui__SearchBar-module__searchBar {
+  padding:8px 0;
+}
+
+.search .search-container .nitro-ui__SearchBar-module__searchBar .nitro-ui__SearchBar-module__inputWrapper .nitro-ui__SearchBar-module__input {
+  font-size:20px;
+  line-height:27px;
+}
+
+@media (width<=1023.98px) {
+  .search .error-msg {
+    margin-left:0;
+  }
+
+  .search .search-container {
+    flex-wrap:wrap;
+  }
+
+  .search .search-container .nitro-ui__SearchBar-module__searchBar,.search .search-container label,.search .search-container .search-right-content {
+    width:100%;
+  }
+}
+
+@media (width>=1440px) {
+  .search .search-container .nitro-ui__SearchBar-module__page {
+    width:685px!important;
+  }
+}

@@ -1,0 +1,357 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.gst-add-address {
+  box-sizing:border-box;
+  width:100%;
+  max-width:800px;
+  margin-bottom:24px;
+}
+
+.gst-add-address__edit-header {
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:16px 40px;
+  display:flex;
+}
+
+.gst-add-address__edit-header h3 {
+  color:var(--nitro-form-blue-dark-2-90);
+  margin:0;
+  font-size:20px;
+  font-weight:500;
+  line-height:27px;
+}
+
+.gst-add-address__delete {
+  color:var(--nitro-form-error-red-70-base);
+  font:inherit;
+  cursor:pointer;
+  background:0 0;
+  border:0;
+  align-items:center;
+  gap:8px;
+  margin-left:auto;
+  padding:0;
+  font-size:14px;
+  font-weight:500;
+  line-height:19px;
+  display:inline-flex;
+}
+
+.gst-add-address__delete svg {
+  flex-shrink:0;
+  width:24px;
+  height:24px;
+}
+
+.gst-add-address__button {
+  color:var(--nitro-forms-blue-main,#0473ea);
+  font:inherit;
+  text-align:left;
+  cursor:pointer;
+  background:0 0;
+  border:0;
+  align-items:center;
+  gap:10px;
+  margin-left:37%;
+  padding:9px 0;
+  display:flex;
+}
+
+.gst-add-address__subtitle {
+  font-size:14px;
+}
+
+.gst-add-address__error {
+  color:var(--nitro-form-error-red-70-base);
+  margin:0;
+  font-size:14px;
+}
+
+.gst-add-address__save {
+  background:var(--nitro-form-sc-blue);
+  color:#fff;
+  width:calc(100% - 296px);
+  height:40px;
+  font:inherit;
+  cursor:pointer;
+  border:0;
+  border-radius:50px;
+  align-self:flex-end;
+  font-weight:500;
+}
+
+.gst-add-address__save--incomplete,.gst-add-address__save:disabled {
+  opacity:.5;
+}
+
+.gst-add-address__save:disabled {
+  cursor:default;
+}
+
+.gst-add-address__fields {
+  flex-direction:column;
+  gap:40px;
+  margin-top:24px;
+  display:flex;
+}
+
+.gst-add-address__input-wrapper {
+  width:100%;
+  min-width:0;
+}
+
+.gst-add-address__input-wrapper .nitro-ui__error-message-module__errorContainer .nitro-ui__InlineFeedback-module__message {
+  overflow-wrap:anywhere;
+  width:calc(100% - 20px);
+}
+
+.gst-add-address__row {
+  grid-template-columns:minmax(0,256px) minmax(0,1fr);
+  gap:40px;
+  display:grid;
+}
+
+.gst-add-address__row>label,.gst-add-address__row>#gst-registration-address-label {
+  color:var(--nitro-form-blue-dark-2-90);
+  font-size:16px;
+  font-weight:500;
+  line-height:21px;
+}
+
+.gst-add-address__row .address-component>div {
+  flex-direction:column;
+  gap:20px;
+  min-width:0;
+  display:flex;
+}
+
+@media (width<=1023.98px) {
+  .gst-add-address__button {
+    margin-left:0;
+  }
+
+  .gst-add-address__save {
+    width:100%;
+  }
+
+  .gst-add-address__row {
+    grid-template-columns:minmax(0,1fr);
+    gap:16px;
+  }
+}
+
+@keyframes gst-address-loading {
+  to {
+    transform:rotate(360deg);
+  }
+}
+
+.gst-address {
+  width:100%;
+  max-width:800px;
+}
+
+.gst-address__loading {
+  text-align:center;
+  min-height:calc(100dvh - 240px);
+  color:var(--nitro-form-blue-dark-2-90);
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  gap:16px;
+  padding:24px;
+  display:flex;
+}
+
+.gst-address__loading p {
+  margin:0;
+  font-size:16px;
+  line-height:24px;
+}
+
+.gst-address__spinner {
+  box-sizing:border-box;
+  border:3px solid var(--nitro-form-grey-50,#d9d9d9);
+  border-top-color:var(--nitro-form-sc-blue);
+  border-right-color:var(--nitro-form-sc-blue);
+  border-radius:50%;
+  flex-shrink:0;
+  width:48px;
+  height:48px;
+  animation:1.2s linear infinite gst-address-loading;
+  display:block;
+  position:relative;
+}
+
+.gst-address__spinner:after {
+  content:"";
+  border:2px solid #0000;
+  border-bottom-color:var(--nitro-form-blue-dark-2-90);
+  border-left-color:var(--nitro-form-blue-dark-2-90);
+  border-radius:50%;
+  animation:.8s linear infinite reverse gst-address-loading;
+  position:absolute;
+  inset:6px;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .gst-address__spinner,.gst-address__spinner:after {
+    animation:none;
+  }
+}
+
+.gst-address input::placeholder,.gst-address textarea::placeholder {
+  color:var(--nitro-form-grey-50);
+  opacity:1;
+}
+
+.gst-address h2 {
+  color:var(--nitro-form-blue-dark-2-90);
+  margin:0 0 40px;
+  font-size:30px;
+  font-weight:500;
+}
+
+.gst-address__row {
+  overflow-wrap:anywhere;
+  border-bottom:1px solid #e5e5e5;
+  grid-template-columns:minmax(0,256px) minmax(0,1fr);
+  gap:40px;
+  margin-bottom:40px;
+  padding-bottom:40px;
+  display:grid;
+}
+
+:is(.gst-address__row--mailing-question,.gst-address__row:has(#gst-mailing-address-label)) {
+  border-bottom:0;
+}
+
+:is(.gst-address__row--mailing-question:last-child,.gst-address__row:has(#gst-mailing-address-label):last-child) {
+  margin-bottom:0;
+  padding-bottom:40px;
+}
+
+.gst-address__row:has(+.gst-address__row--new-address) {
+  border-bottom:0;
+  margin-bottom:24px;
+  padding-bottom:0;
+}
+
+.gst-address__label {
+  color:var(--nitro-form-blue-dark-2-90);
+  font-weight:500;
+}
+
+.gst-address .nitro-ui__Radio-module__radio:has(small) {
+  align-items:flex-start;
+}
+
+.gst-address small {
+  margin-top:4px;
+  font-size:14px;
+  font-weight:400;
+  line-height:19px;
+  display:block;
+}
+
+.gst-address__link {
+  color:var(--nitro-form-sc-blue);
+  cursor:pointer;
+  font:inherit;
+  background:0 0;
+  border:0;
+  padding:16px 0;
+}
+
+.gst-address__new-address {
+  flex-direction:column;
+  gap:40px;
+  min-width:0;
+  display:flex;
+}
+
+.gst-address__added-address {
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;
+  gap:16px;
+  width:100%;
+  min-width:0;
+  display:grid;
+}
+
+.gst-address__actions {
+  gap:12px;
+  display:flex;
+}
+
+.gst-address__actions .gst-address__link {
+  white-space:nowrap;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  padding:0;
+  display:flex;
+}
+
+.gst-address__actions .gst-address__link svg {
+  width:24px;
+  height:24px;
+}
+
+.gst-address__row--new-address {
+  align-items:start;
+  row-gap:40px;
+}
+
+.gst-address__location-label {
+  align-items:center;
+  min-height:42px;
+  font-size:16px;
+  line-height:21px;
+  display:flex;
+}
+
+.gst-address__address-fields {
+  grid-column:2;
+}
+
+.gst-address__address-fields .address-component>div {
+  flex-direction:column;
+  gap:20px;
+  display:flex;
+}
+
+.gst-address__save {
+  background:var(--nitro-form-sc-blue);
+  color:#fff;
+  width:100%;
+  height:40px;
+  font:inherit;
+  cursor:pointer;
+  border:0;
+  border-radius:50px;
+  font-weight:500;
+}
+
+.gst-address__save:disabled {
+  cursor:default;
+  opacity:.5;
+}
+
+@media (width<=640px) {
+  .gst-address__row {
+    grid-template-columns:minmax(0,1fr);
+    gap:16px;
+  }
+
+  .gst-address__address-fields {
+    grid-column:1;
+    margin-top:24px;
+  }
+
+  .gst-address h2 {
+    font-size:24px;
+  }
+}

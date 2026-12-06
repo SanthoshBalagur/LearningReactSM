@@ -1,0 +1,24 @@
+import type { ComponentType } from 'react';
+
+export const AustraliaRectangle: ComponentType<any>;
+export const CalendarBlank: ComponentType<any>;
+export const CanadaRectangle: ComponentType<any>;
+export const CaretRight: ComponentType<any>;
+export const ChinaRectangle: ComponentType<any>;
+export const CommonError: ComponentType<any>;
+export const EuroRectangle: ComponentType<any>;
+export const HongKongRectangle: ComponentType<any>;
+export const IndiaRectangle: ComponentType<any>;
+export const JapanRectangle: ComponentType<any>;
+export const ModernEye: ComponentType<any>;
+export const Pencil: ComponentType<any>;
+export const Plus: ComponentType<any>;
+export const Question: ComponentType<any>;
+export const SingaporeRectangle: ComponentType<any>;
+export const Trash: ComponentType<any>;
+export const TrustPoint: ComponentType<any>;
+export const UKRectangle: ComponentType<any>;
+export const USRectangle: ComponentType<any>;
+export const Upload: ComponentType<any>;
+export const VietnamRectangle: ComponentType<any>;
+export const X: ComponentType<any>;

@@ -1,0 +1,505 @@
+{
+  "IDLE_TIMEOUT": {
+    "NAME": "idleTimeOut",
+    "HEADER_CONTENT": "Still with us?",
+    "SUBHEADER_CONTENT": "",
+    "BODY_CONTENT": [
+      "Security and privacy are essential to us and you’ve been gone for a while. Due to inactivity, you will be re-directed away from the application."
+    ],
+    "BODY_SUBCONTENT": " ",
+    "BUTTONS": [
+      "Leave the application",
+      "Stay in the application"
+    ]
+  },
+  "CURRENCY_CODES": {
+    "INR": "INR"
+  },
+  "ACCOUNT_TYPES": {
+    "TASC_GBG": "tasc_gbg_account",
+    "FOREIGN_CURRENCY": "foreign_currency_account"
+  },
+  "STORE_KEY": {
+    "STAGES": "stages",
+    "APPLICANTS": "applicants",
+    "FORMS": "forms",
+    "APPLICATION": "application",
+    "LOV": "lov",
+    "UWX_REFERENCE": "uwxReference",
+    "STAGE": "stage",
+    "FLOW": "flow",
+    "ACTIVE_APPLICANT_NO": "activeApplicantNo",
+    "APPLICANT_NO": "applicantNo",
+    "SHARE_HOLDERS": "shareHolders",
+    "NEW": "NEW",
+    "RESUME": "RESUME",
+    "OTHER_DIRECTOR": "OTHER_DIRECTOR",
+    "IDLE": "idle",
+    "DIRECTORS": "directors",
+    "QUESTIONNAIRE": "questionnaire",
+    "COMPANY": "company",
+    "CONTACT": "contact",
+    "RESPONSE": "response"
+  },
+  "CARD_HOLDER_TEXT": {
+    "HOLDER_LABEL": "Card Holder",
+    "DELETE": "Delete",
+    "ADD_SUPPLEMENTARY": "Add Supplementary Cardholder(s)",
+    "SUPPLEMENTARY_FIELD_PREFIX": "supplementaryCardholder_"
+  },
+  "DISPLAY_TEXT": {
+    "YES": "Yes",
+    "READ_MORE": "Read More",
+    "READ_LESS": "Read Less"
+  },
+  "MOBILE_NUMBER_MAX_LENGTH": 11,
+  "SESSION_AUTH_DETAILS": {
+    "CSL_ACCESS_TOKEN": "csl-access-token",
+    "CSL_REFRESH_TOKEN": "csl-refresh-token",
+    "EXPIRES_IN": "expires-in",
+    "REFRESH_TIME": "refresh-time",
+    "MILLISECONDS_PER_SECOND": 1000,
+    "TOKEN_REFRESH_BUFFER_MS": 180000,
+    "ERROR_CODES": {
+      "VALERR03": "VALERR03",
+      "EX01": "EX01"
+    }
+  },
+  "READ_MORE_PREVIEW_MAX_LENGTH": 40,
+  "REVIEW_EDIT_ICON_SIZE": 24,
+  "BACK": "back",
+  "STAGES": {
+    "INITIAL_STAGE": "acknowledgement",
+    "ACKNOWLEDGEMENT": "acknowledgement",
+    "OTP_REQUEST": "otpRequest",
+    "COMPANY": "company",
+    "CONTACT": "contact",
+    "ENTITY_SEARCH": "entitySearch",
+    "IDENTIFY_BUSINESS": "identifyBusiness",
+    "GST_INFORMATION": "gstInformation",
+    "GST_GET_LIST": "gstGetList",
+    "GST_SAVE": "gstSave",
+    "GST_DELETE": "gstDelete",
+    "PREFERENCE": "preference",
+    "BUSINESS": "business",
+    "TRANSACTION": "transaction",
+    "IDENTIFY_APPLICANT": "identifyApplicant",
+    "FORMS": "forms",
+    "SEARCH": "search",
+    "DIRECTOR": "director",
+    "REVIEW": "review",
+    "MANDATE": "mandate",
+    "TAX": "tax",
+    "CONFIRM": "confirm",
+    "SAVE": "save",
+    "SEND_LINK": "sendLink",
+    "DELETE": "delete",
+    "DOCUMENT_UPLOAD": "documentUpload",
+    "REVIEW_CODE": "reviewCode",
+    "VERIFY": "verify",
+    "THANK_YOU": "thankYou"
+  },
+  "PAN_REGEX": {
+    "TRAILING_SPACE": "\\s",
+    "INVALID_CHARACTERS": "[^a-zA-Z0-9]",
+    "ALPHANUMERIC": "^[a-zA-Z0-9]+$"
+  },
+  "PURPOSE_OF_ACCOUNT_OTHERS_CODE": "03",
+  "VALIDATION_MESSAGES": {
+    "MIN_LENGTH": "Minimum {minLength} characters required",
+    "MAX_LENGTH": "Maximum {maxLength} characters allowed",
+    "NUMBERS_ONLY": "Please Enter Numbers Only",
+    "INVALID_TYPE": "Only PNG, JPEG, PDF are allowed",
+    "INVALID_SIZE": "File size must be 5MB or less",
+    "UPLOAD_FAILED": "Upload failed. Please try again.",
+    "REQUIRED_FIELD": "Please provide {label}",
+    "LABEL": "{label}",
+    "DEFAULT_FIELD_LABEL": "this input"
+  },
+  "SME_ACCOUNT_APPLICATION": "SME Account Application",
+  "THANK_YOU_INFO_TITLE": "We’ve received",
+  "THANK_YOU_INFO_DESC": "your application.",
+  "FORM_VALID": "form-valid",
+  "FORM_INVALID": "form-invalid",
+  "NOTICE_MODEL": {
+    "TITLE": "We’re retrieving your business info...",
+    "DESCRIPTION": "It may take some time to retrieve your business information, please continue with your application in the meantime.",
+    "BUTTON_TEXT": "OK"
+  },
+  "NOTICE_MODEL_KEY": "noticeModel",
+  "CONTACT_OTP_KEY": "contactOtp",
+  "LOADER": {
+    "ERROR": "error",
+    "IDLE": "idle",
+    "PENDING": "pending",
+    "SUCCESS": "success"
+  },
+  "LOADER_PROGRESS_TITLE": "We're still retrieving your business info...",
+  "LOADER_PROGRESS_DESC": "It will take just a few more minutes, please wait or you can come back later",
+  "LOADER_COMPLETE_TITLE": "We've got your <br/> business info",
+  "Y_N_VALUES": {
+    "Y": "Y",
+    "N": "N"
+  },
+  "INFO_TOOLTIP_VALUE": "yes",
+  "INFO_DRAWER": {
+    "BUTTON_TEXT": "OK"
+  },
+  "DRAWER_TEXT": {
+    "EDIT_ICON_SIZE": 16,
+    "LABEL_PLACEHOLDER": "{label}",
+    "TRIGGER_ID_SUFFIX": "trigger",
+    "INPUT_ID_SUFFIX": "input",
+    "INPUT_TYPE": "text",
+    "HIDDEN_INPUT_TYPE": "hidden",
+    "INPUT_STATUS": {
+      "ERROR": "error",
+      "DEFAULT": "none"
+    },
+    "INPUT_READ_ONLY": true,
+    "DEFAULT_DISABLED": false,
+    "APPEND_TO_ROOT": false,
+    "CLOSE_ON_OVERLAY_CLICK": false,
+    "SHOW_LEFT_CLOSE": true
+  },
+  "PDF_RESIZE_EVENT": "resize",
+  "UPLOAD": {
+    "ACCEPTED_FILE_TYPES": ".pdf,.jpg,.jpeg,.png",
+    "DEFAULT_ERROR_KEY": "DEFAULT",
+    "ALLOWED_FILE_EXTENSIONS": {
+      "PDF": "pdf",
+      "JPG": "jpg",
+      "JPEG": "jpeg",
+      "PNG": "png"
+    },
+    "MAX_FILE_SIZE_BYTES": 5242880,
+    "FILE_SIZE_MB": "MB",
+    "PREVIEW_DRAWER_HEIGHT": "90%",
+    "OK_LABEL": "OK",
+    "SUB_TITLE": "JPG, PNG, or PDF only • 5 MB max",
+    "SIGNATURE_SUBTEXT": "Please sign on a white piece of paper, and ensure that your signature is clearly visible.",
+    "PDF_LOADING_TEXT": "loading pdf...",
+    "UPLOAD_CHOOSE": {
+      "UPLOAD_TAKE_A_PICTURE": "Take a picture",
+      "UPLOAD_OR": ", or ",
+      "UPLOAD_CHOOSE_A_FILE": "choose a file"
+    },
+    "FILE_FORMAT_ERROR": "Incompatible file format, please try again with JPG, PNG or PDF only.",
+    "FILE_SIZE_ERROR": "File size should not exceed 5MB",
+    "UPLOAD_ERROR": "unable to upload the document at the moment",
+    "UPLOAD_MANDATE": "Document upload is mandatory",
+    "FORMAT_ERROR": "Incompatible file format, please try again with JPG, PNG or PDF only.",
+    "SIZE_ERROR": "File size should not exceed 5MB",
+    "UPLOAD_DOC_INFO": {
+      "SIGNATURE_SPECIMEN": {
+        "DOC_TYPE": "T0308",
+        "DOC_CATEGORY": "R0006"
+      }
+    },
+    "UPLOAD_FORM_DATA_KEYS": {
+      "FILE": "file",
+      "APPLICANT_NO": "applicantNo",
+      "FILE64": "file64",
+      "FILE_NAME": "fileName",
+      "DOC_NAME": "docName",
+      "OTHER_DOC_NAME": "otherdocName",
+      "DOC_TYPE_CODE": "docTypeCode",
+      "SIZE": "size",
+      "DOC_CATEGORY_CODE": "docCategoryCode",
+      "EXTENSION": "extension"
+    },
+    "DEFAULT_APPLICANT_NO": "1",
+    "FIELD_NAMES": {
+      "SIGNATURE_SPECIMEN": "signatureSpecimen"
+    },
+    "ACCEPT_JSON_HEADER": {
+      "Accept": "application/json"
+    },
+    "FILE_UPLOAD_ERRORS": {
+      "FIELD_INFO_NOT_EXISTS": "File Upload: Field Info not exists.",
+      "UPLOAD_FAILED": "Upload failed with status ",
+      "DELETE_FAILED": "Document delete failed: ",
+      "PREVIEW_FAILED": "Preview request failed: "
+    },
+    "UPLOAD_STATUS": {
+      "IDLE": "idle",
+      "UPLOADING": "uploading",
+      "SUCCESS": "success",
+      "ERROR": "error",
+      "COMPLETED": "completed",
+      "PENDING": "pending",
+      "PREVIEW": "preview"
+    },
+    "UPLOADING_DISPLAY_TEXT": "Uploading",
+    "ACCEPTED_FILE_EXTENSIONS": "'pdf', 'jpg', 'jpeg', 'png'",
+    "DEFAULT_FILE_EXTENSION": "jpg",
+    "GENERIC_ERROR_MESSAGE": "Something, went wrong!",
+    "ABORT_ERROR_NAMES": [
+      "CanceledError",
+      "AbortError"
+    ],
+    "HTTP_METHOD": {
+      "POST": "POST"
+    },
+    "AUTH_TOKEN": "SDSF",
+    "DOC_ID_KEY": "docId",
+    "NETWORK_ERROR_MESSAGE": "Network error during upload",
+    "UPLOAD_ABORTED_MESSAGE": "Upload aborted",
+    "ABORT_ERROR_NAME": "AbortError",
+    "ABORT_EVENT_NAME": "abort"
+  },
+  "HTTP_HEADERS": {
+    "JSON_REQUEST_HEADER": {
+      "Content-Type": "application/json"
+    },
+    "JSON_ACCEPT_HEADER": {
+      "Accept": "application/json"
+    },
+    "AUTHORIZATION": "Authorization",
+    "REFRESH_TOKEN": "refreshToken",
+    "BEARER_SCHEME": "Bearer",
+    "POST": "POST"
+  },
+  "ERROR_MESSAGES": {
+    "FILE_READ_FAILED": "Failed to read file"
+  },
+  "FILE_UPLOAD": {
+    "MAX_SIZE": 5242880,
+    "ACCEPT": ".png,.jpeg,.pdf",
+    "ALLOWED_MIME_TYPES": [
+      "png",
+      "jpeg",
+      "pdf"
+    ],
+    "ERROR_ID_SUFFIX": "-error",
+    "REMOVE_LABEL": "Remove file",
+    "PREVIEW_LABEL": "Preview",
+    "STATUS": {
+      "IDLE": "idle",
+      "UPLOADING": "uploading",
+      "SUCCESS": "success",
+      "ERROR": "error"
+    },
+    "ZONE_TEXT": {
+      "IDLE": "Upload",
+      "UPLOADING": "Uploading...",
+      "SUCCESS": "Uploaded",
+      "ERROR": "Failed"
+    }
+  },
+  "NUMBERS": {
+    "ZERO": 0,
+    "ONE": 1
+  },
+  "JS_TYPES": {
+    "STRING": "string",
+    "OBJECT": "object",
+    "NUMBER": "number"
+  },
+  "ADDITIONAL_DOCUMENT": {
+    "OTHER_DOCUMENT_TYPE_CODE": "08",
+    "DOCUMENT_TYPES": [
+      {
+        "docName": "01",
+        "docType": "T0309",
+        "docCategory": "R0007"
+      },
+      {
+        "docName": "02",
+        "docType": "T0310",
+        "docCategory": "R0008"
+      },
+      {
+        "docName": "03",
+        "docType": "T0311",
+        "docCategory": "R0009"
+      },
+      {
+        "docName": "04",
+        "docType": "T0312",
+        "docCategory": "R0010"
+      },
+      {
+        "docName": "05",
+        "docType": "T0313",
+        "docCategory": "R0011"
+      },
+      {
+        "docName": "06",
+        "docType": "T0314",
+        "docCategory": "R0012"
+      },
+      {
+        "docName": "07",
+        "docType": "T0315",
+        "docCategory": "R0013"
+      },
+      {
+        "docName": "08",
+        "docType": "T0316",
+        "docCategory": "R0014"
+      }
+    ],
+    "ERROR_MESSAGES": {
+      "SELECT_TYPE_BEFORE_UPLOAD": "Select a document type before uploading.",
+      "ENTER_NAME_BEFORE_UPLOAD": "Enter the document name before uploading.",
+      "SELECT_TYPE_BEFORE_DELETE": "Select a document type before deleting.",
+      "DOCUMENT_MAPPING_NOT_FOUND": "No document type/category mapping for the selected document.",
+      "DELETE_FAILED": "Unable to delete document. Please try again."
+    },
+    "OTHER_DOCUMENTS_FIELD": "otherDocuments",
+    "OTHER_DOCUMENTS_ROW_PREFIX": "otherDocuments_",
+    "ROW_SEPARATOR": "_row_",
+    "ADD_BUTTON_TEXT": "Add Document"
+  },
+  "DIRECTOR_FIELD_ERROR": {
+    "applicantType": "Applicant Type is required",
+    "name": "Name is required",
+    "dob": "Date of Birth is required",
+    "email": "Email is required",
+    "emailInvalid": "Enter a valid email",
+    "mobileNo": "Mobile Number is required",
+    "mobileNoInvalid": "Enter valid 10-digit Mobile Number"
+  },
+  "DIRECTOR_BUTTON_TEXT": {
+    "eKyCStatus": "Complete cKYC",
+    "SEND_LINK": "Send Link",
+    "SAVE": "Save"
+  },
+  "CHECKBOX_TEXT": {
+    "ADD_DIRECTOR": "Add Key Stakeholder",
+    "DIRECTORTYPE": "(Director/Guarantor/Entity)",
+    "EDIT": "Edit",
+    "DELETE": "Delete",
+    "DELETE_DIRECTOR": "Delete Director",
+    "FILLED": "Link Sent",
+    "NOT_FILLED": "Not Filled",
+    "NEW_DIRECTOR": "New Director",
+    "SAVE": "Save",
+    "ADD_NEW_APPLICANT": "Add new applicant",
+    "MANUAL": "manual-",
+    "DIRECTOR": "Director",
+    "NEW_DIRECTOR_FORM": "New-director-form",
+    "DIRECTOR_FORM": "director-form"
+  },
+  "DIRECTOR_REGEX": {
+    "EMAIL": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$",
+    "MOBILE_NO": "^\\d{10}$"
+  },
+  "DATE_FORMAT": {
+    "NUMERIC": "numeric",
+    "TWO_DIGITS": "2-digit",
+    "LANGUAGE": "en-US"
+  },
+  "DATE_PICKER": {
+    "PLACEHOLDER_DAY": "DD",
+    "PLACEHOLDER_MONTH": "MM",
+    "PLACEHOLDER_YEAR": "YYYY",
+    "ARIA_LABEL_DAY": "Day",
+    "ARIA_LABEL_MONTH": "Month",
+    "ARIA_LABEL_YEAR": "Year",
+    "ARIA_LABEL_OPEN_CALENDAR": "Open calendar",
+    "CALENDAR_ICON": "📅"
+  },
+  "EKYC_STATUS": {
+    "COMPLETED": "COMPLETED"
+  },
+  "ERROR": "error",
+  "TNC_VALUES": {
+    "ACCEPTED_VALUE": "true",
+    "READ_AND_ACCEPTED": "Read and Accepted",
+    "READ_AND_ACCEPT": "Tap to read and accept",
+    "READ_ACCEPT_UNDERSTOOD": "Read, understood and accepted",
+    "TNC_ERROR": "Please make sure you have read, understood and accepted the Terms and Conditions.",
+    "PDF_PAGE_": "pdf_Page_",
+    "LOAD_ERROR": "PDF load error",
+    "DOWNLOAD": "Download",
+    "PDF": "pdf",
+    "TNC_DOWNLOAD": "TNC Download",
+    "NINETYFIVE_PERCENT": "95%",
+    "PDF_FILENAME": "data:application/pdf;filename:",
+    "PDF_BASE64": ".pdf;base64,",
+    "ONE": "1",
+    "TWO": "2",
+    "ZERO": "0",
+    "BASE64": "base64",
+    "ACCEPT": "I accept",
+    "SCROLLDOWN": "Scroll Down"
+  },
+  "TNC_REGEX": {
+    "PDF_FILENAME": "/\\/([^/]+)\\.[^/.]+$/"
+  },
+  "PROFILE_FORM": {
+    "ADD_DIRECTOR": "Add Key Stakeholder",
+    "DELETE": "Delete",
+    "ADD_NEW_APPLICANT": "Add new applicant",
+    "SAVE_BUTTON": "Save",
+    "LABELS": {
+      "APPLICANT_TYPE": "Which type(s) of account* would you like to open?",
+      "NAME": "Name",
+      "NATIONALITY": "Nationality",
+      "COUNTRY_OF_RESIDENCE": "Country of residence",
+      "ADDRESS": "Address",
+      "MOBILE_NO": "Mobile Number",
+      "EMAIL": "Email"
+    },
+    "FIELD_ERRORS": {
+      "APPLICANT_TYPE": "Please provide applicant type details",
+      "NAME": "Please provide name details",
+      "NATIONALITY": "Please provide nationality details",
+      "COUNTRY_OF_RESIDENCE": "Please provide country of residence details",
+      "RESIDENTIAL_ADDRESS": "Please provide residential address details",
+      "DOB": "Please provide date of birth details",
+      "MOBILE_NO": "Please provide mobile number details",
+      "EMAIL": "Please provide email details",
+      "SAVE": "Please save the form"
+    },
+    "ADDRESS_FIELDS": {
+      "PLACEHOLDERS": {
+        "STREET": "Enter the street",
+        "CITY": "Enter the city",
+        "STATE": "Enter the state",
+        "ZIP": "Enter the zip",
+        "COUNTRY": "Enter the country"
+      },
+      "ERRORS": {
+        "STREET": "Please provide street details",
+        "CITY": "Please provide city details",
+        "STATE": "Please provide state details",
+        "ZIP": "Please provide zip details",
+        "COUNTRY": "Please provide country details"
+      }
+    }
+  },
+  "JOURNEY_MODEL": {
+    "HARD_STOP": "hardStop",
+    "RETRY": "retry",
+    "RETRY_HARD_STOP": "retryHardStop",
+    "RESUME_LATER": "Resume later",
+    "TRY_AGAIN": "Try again",
+    "CONTINUE": "Continue",
+    "GO_BACK": "Go back",
+    "OK": "Ok"
+  },
+  "BROWSER_INFO": {
+    "CLOSE_CONFIRMATION_MESSAGE": "Leaving this page will discard your current session. Do you want to continue?"
+  },
+  "TYPE_OF_BUSINESS": {
+    "GENERAL_PARTNERSHIP": "General partnership",
+    "SOLE_PROPRIETORSHIP": "Sole proprietorship",
+    "SOLE_PROPRIETORSHIP_TRADER": "Sole proprietorship/trader",
+    "PUBLIC_AUTHORITY": "Public authority",
+    "LIMITED_PARTNERSHIP": "Limited partnership",
+    "COMPANY_LIMITED_BY_SHARES": "Company limited by shares",
+    "PRIVATE_COMPANY_LIMITED_BY_SHARES": "Private Company limited by shares",
+    "COOPERATIVE_SOCIETY": "Cooperative society",
+    "TRUST_FUND": "Trust fund",
+    "SIMPLE_COMPANY": "Simple Company"
+  },
+  "RESET": {
+    "BACK_TO_HOME": "Back to Home"
+  },
+  "LOV_DESC": {
+    "TWO": "02"
+  }
+}

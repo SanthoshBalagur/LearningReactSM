@@ -1,0 +1,33 @@
+{
+  "terms": [
+    [
+      {
+        "termName": "Service Level Agreement",
+        "className": "tnc-sla",
+        "termContent": [
+          "<div><b>1. Agreement</b></div>",
+          "<div><b>i.</b> This Service Level Agreement (<b>\"SLA\"</b>) supplements and shall be read in conjunction with the terms of the Standard Terms and other agreements and/or documents in relation thereto (<b>\"Agreement\"</b>) and is in relation to payments services (<b>\"Statutory Payments Services\"</b>) by Us to You in relation to statutory remittances including but not limited to provident fund, tax remittances whether for indirect and/or direct tax and/or value added tax, required to be made by You to Government authorities (<b>\"Statutory Authorities\"</b>); and</div>",
+          "<div><b>ii.</b> Any Annexure(s) and/or Schedule(s) appended hereto shall form an integral part of this SLA; and</div>",
+          "<div><b>iii.</b> Except to the extent as modified hereunder, all other terms and conditions of the Agreement applicable to and in respect of the Services shall, mutatis mutandis, continue to apply to the Statutory Payments Services hereunder.</div>",
+          "<div><b>2. Definitions</b></div>",
+          "<div><b>i.</b> All capitalized terms and expressions unless defined herein shall have the same meaning as assigned in the terms of the Agreement.</div>",
+          "<div><b>ii.</b> The term <b>\"Agreement\"</b> shall, without prejudice to the terms of the Agreement, also additionally mean and include the terms of this SLA.</div>",
+          "<div><b>iii.</b> The term <b>\"Account\"</b> shall, without prejudice to the terms of the Agreement, for the purpose of this SLA only and the Statutory Payments Services hereunder, mean the Account No. held by You with Us at our branch located at, or such other account specifically designated for the purposes of this SLA by You to Us in writing and which has been received by Us.</div>",
+          "<div><b>iv.</b> The term <b>\"Instruction\"</b> shall, without prejudice to the terms of the Agreement, for the purpose of this SLA only and the Statutory Payments Services hereunder, also mean and include the file/form with relevant factual details (<b>\"Form\"</b>) sent by You to Us via Straight2Bank Web.</div>",
+          "<div><b>3. Terms</b></div>",
+          "<div><b>i.</b> That We shall provide such Statutory Payments Services through arrangement(s) with various independent financial institutions (<b>\"External Banks\"</b>);</div>",
+          "<div><b>ii.</b> That You hereby authorize Us to debit the Account and remit such monies (<b>\"Remittances\"</b>), upon and in accordance with Your Instructions to certain designated external accounts (<b>\"External Accounts\"</b>);</div>",
+          "<div><b>iii.</b> That We are not responsible for and nor have any control whatsoever at any point of time once the Remittances have been made by Us to such External Accounts/Banks, and We are hereby not responsible nor liable in any manner for:</div>",
+          "<ul><li><b>(i)</b> misuse, fraud, misconduct, negligence, theft and/or misappropriation of such monies by the External Banks; or</li><li><b>(ii)</b> other acts or omissions of the External Banks; or</li><li><b>(iii)</b> excess or shortfall in payments by You to the Statutory Authorities when Remittances are made hereunder; or</li><li><b>(iv)</b> any inaccurate or incomplete information provided by You in the Form and/or in the Instruction which may lead to a payment being wrongly made by Us.</li></ul>",
+          "<div><b>iv.</b> That You hereby consent to and authorize the Bank to disclose information relating to Your accounts, facilities, and/or dealings with the Bank, to such External Banks, on a need-to-know basis.</div>",
+          "<div><b>v.</b> That You hereby certify that all information provided in the Form is true, accurate, correct, current and complete and constitutes all necessary information as required to be furnished by You to the Statutory Authorities and/or the External Banks, as the case may be.</div>",
+          "<div><b>vi.</b> That We do not have any obligation whatsoever to independently verify any of the information provided to Us by You via any Instruction and/or Form for the performance of the Statutory Payments Services hereunder.</div>",
+          "<div><b>vii.</b> That in consideration of Us providing You with the Statutory Payments Services, You agree to pay Us service charges, as may be notified by Us to You in writing from time to time.</div>",
+          "<div><b>viii.</b> That We shall not be liable nor responsible in any manner whatsoever for any incidental, consequential, indirect or special damages caused to You.</div>",
+          "<div><b>ix.</b> That You confirm that the specific User IDs set out in Annexure A hereto are hereby authorised by You to act, operate and/or avail of, on behalf of You, the Statutory Payments Services from Us, in accordance with the terms hereof.</div>",
+          "<div>We shall be entitled to modify and/or cancel and/or suspend Statutory Payment Service at any time and shall make reasonable efforts to inform You of such modification, cancellation and/or suspension, as the case may be.</div>"
+        ]
+      }
+    ]
+  ]
+}

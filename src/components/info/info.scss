@@ -1,0 +1,12 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.info__text {
+  color:var(--nitro-form-grey-80);
+  margin-bottom:16px;
+  font-size:14px;
+  line-height:20px;
+}
+
+.info__text#disclaimer:has(+.info__text#chequeBookDisclaimer) {
+  margin-bottom:0;
+}

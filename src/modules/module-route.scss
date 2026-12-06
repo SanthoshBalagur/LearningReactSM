@@ -1,0 +1,61 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.form-layout-thankyou .nitro-ui__FormLayout-module__content {
+  margin-left:50%!important;
+}
+
+.form-layout-thankyou .nitro-ui__FormLayout-module__content .nitro-ui__BubbleCornerCard-module__container {
+  width:500px;
+  padding-top:200px;
+}
+
+.form-layout-thankyou .nitro-ui__FormLayout-module__content .nitro-ui__BubbleCornerCard-module__container .nitro-ui__FormLayout-module__contentContainer {
+  max-width:500px;
+  --content-gap:0!important;
+}
+
+.form-layout-thankyou .nitro-ui__FormLayout-module__header {
+  justify-content:center;
+  align-items:center;
+  height:100%;
+  margin-top:0;
+  display:flex;
+  width:50%!important;
+}
+
+.form-layout-thankyou .nitro-ui__FormLayout-module__contentContainer {
+  padding:150px 136px 0;
+}
+
+@media (width<=1023.98px) {
+  .form-layout-thankyou .nitro-ui__FormLayout-module__content {
+    margin-left:0!important;
+  }
+
+  .form-layout-thankyou .nitro-ui__FormLayout-module__content .nitro-ui__BubbleCornerCard-module__container {
+    width:100%;
+    padding:40px;
+  }
+
+  .form-layout-thankyou .nitro-ui__FormLayout-module__header {
+    align-items:center;
+    height:auto;
+    width:100%!important;
+  }
+
+  .form-layout-thankyou .nitro-ui__FormLayout-module__contentContainer {
+    padding:30px;
+  }
+}
+
+.stage-header--documentUpload {
+  margin-bottom:0;
+  font-size:16px;
+}
+
+.stage-header__sub-label {
+  color:var(--nitro-form-grey-80);
+  max-width:calc(100% - 170px);
+  margin-bottom:40px;
+  font-size:.875rem;
+}

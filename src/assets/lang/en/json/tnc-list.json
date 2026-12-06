@@ -1,0 +1,71 @@
+{
+  "lang": "en-US",
+  "terms": [
+    [
+      {
+        "termId": "tc001",
+        "termName": "Resolution",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc001.json"
+      },
+      {
+        "termId": "tc002",
+        "termName": "Aadhaar Declaration",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc002.json"
+      },
+      {
+        "termId": "tc003",
+        "termName": "Central KYC Registry (CKYCR) Declaration",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc003.json"
+      },
+      {
+        "termId": "tc004",
+        "termName": "Standard Chartered Bank, India Branch (UPI Collection Service Supplement)",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc004.json"
+      },
+      {
+        "termId": "tc005",
+        "termName": "Service Level Agreement",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc005.json"
+      },
+      {
+        "termId": "tc006",
+        "termName": "Standard Terms",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc006.json"
+      },
+      {
+        "termId": "tc007",
+        "termName": "Regulatory Compliance Statement (the \"Statement\")",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/lang/en/json/tnc/tnc007.json"
+      },
+      {
+        "termId": "tc008",
+        "termName": "Country Supplement (India)",
+        "termVersion": "1.0",
+        "termRead": "yes",
+        "termDownload": "yes",
+        "termPdf": "../assets/tnc008.json"
+      }
+    ]
+  ]
+}

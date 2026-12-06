@@ -1,0 +1,67 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.accordionWithLabel {
+  border-top:1px solid #e5e5e5;
+  flex-flow:wrap;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+  margin-bottom:40px;
+  padding-top:40px;
+  display:flex;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer {
+  width:430px;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem {
+  border:0;
+  margin-bottom:0;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionHeader {
+  text-transform:capitalize;
+  padding:0;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionHeader .nitro-ui__Accordions-module__titleText {
+  color:var(--nitro-form-grey-black);
+  margin-bottom:25px;
+  font-size:20px;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionHeader .nitro-ui__Accordions-module__iconWrapper {
+  color:var(--sc-blue-main);
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionContent .nitro-ui__Accordions-module__contentGap {
+  padding:0;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionContent .nitro-ui__Accordions-module__contentGap .accordion-child-field {
+  padding-bottom:25px;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionContent .nitro-ui__Accordions-module__contentGap .accordion-child-field .text {
+  margin-bottom:0;
+  display:block;
+}
+
+.accordionWithLabel .nitro-ui__Accordions-module__accordionContainer .nitro-ui__Accordions-module__accordionItem .nitro-ui__Accordions-module__accordionContent .nitro-ui__Accordions-module__contentGap .accordion-child-field .text label {
+  width:100%;
+  padding:0;
+  font-family:SC Prosper Sans Light;
+}
+
+@media (width<=1023.98px) {
+  .accordionWithLabel .nitro-ui__Accordions-module__accordionContainer {
+    width:100%;
+  }
+}
+
+@media (width>=1440px) {
+  .accordionWithLabel .nitro-ui__Accordions-module__accordionContainer {
+    width:685px!important;
+  }
+}

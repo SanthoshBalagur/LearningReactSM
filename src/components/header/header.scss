@@ -1,0 +1,39 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.headers__signatory-link {
+  font:inherit;
+  color:var(--nitro-form-sc-blue);
+  cursor:pointer;
+  background:0 0;
+  border:0;
+  padding:0;
+  text-decoration:underline;
+}
+
+.headers div .nitro-ui__Label-module__title {
+  font-size:30px;
+}
+
+.headers div .nitro-ui__Label-module__subText {
+  font-size:16px;
+}
+
+.headers__note {
+  margin-top:16px;
+}
+
+.headers__note .nitro-ui__SimpleNote-module__simpleNote {
+  background-color:#f3f8fe;
+  border:1px solid #cfe4fb;
+  border-radius:16px;
+  height:inherit!important;
+}
+
+.radioWithLabel .radioWithLabel-container .nitro-ui__Radio-module__radioLabel .title {
+  font-size:20px;
+  font-weight:500;
+}
+
+.nitro-ui__FormLayout-module__contentContainer:has(.gst-address) .headers {
+  display:none;
+}

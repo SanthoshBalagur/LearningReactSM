@@ -1,0 +1,193 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.upload {
+  justify-content:flex-end;
+  align-items:center;
+  width:100%;
+  margin-bottom:20px;
+  display:flex;
+}
+
+.upload__label-wrapper {
+  flex-direction:column;
+  flex:auto;
+  min-width:0;
+  margin-right:20px;
+  display:flex;
+}
+
+.upload .label {
+  min-width:0;
+  color:var(--nitro-form-grey-black);
+  flex:auto;
+  font-size:.875rem;
+  font-weight:500;
+}
+
+.upload__control-wrapper {
+  flex:0 0 150px;
+  width:150px;
+}
+
+.upload__file-wrapper {
+  align-items:center;
+  display:flex;
+  position:relative;
+}
+
+.upload__preview-pill {
+  width:150px!important;
+  height:40px!important;
+  min-height:40px!important;
+  padding:calc(10 * var(--px-unit-402))!important;
+  border-radius:calc(27 * var(--px-unit-402))!important;
+  border:calc(1 * var(--px-unit-402)) solid var(--nitro-form-sc-blue)!important;
+  background-color:unset!important;
+  color:var(--nitro-form-sc-blue)!important;
+  font-size:.875rem!important;
+  font-weight:500!important;
+}
+
+.upload__success-icon {
+  top:50%;
+  right:calc(10 * var(--px-unit-402));
+  width:16px;
+  height:16px;
+  color:var(--nitro-form-green-light-2-60);
+  align-items:center;
+  display:inline-flex;
+  position:absolute;
+  transform:translateY(-50%);
+}
+
+.upload__success-icon svg {
+  width:100%;
+  height:100%;
+}
+
+.upload__remove-pile {
+  border-radius:calc(27 * var(--px-unit-402));
+  border:calc(1 * var(--px-unit-402)) solid var(--nitro-form-error-red-70-base);
+  flex:0 0 60px;
+  justify-content:center;
+  align-items:center;
+  width:60px;
+  height:40px;
+  margin-right:12px;
+  display:inline-flex;
+}
+
+.upload__remove-btn {
+  cursor:pointer;
+  width:16px;
+  height:16px;
+  color:var(--nitro-form-error-red-70-base);
+  background:0 0;
+  border:none;
+  justify-content:center;
+  align-items:center;
+  padding:0;
+  display:inline-flex;
+}
+
+.upload__remove-btn svg {
+  width:100%;
+  height:100%;
+}
+
+.upload__error {
+  width:100%;
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  padding-left:20px;
+  font-size:.75rem;
+  display:block;
+  position:relative;
+}
+
+.upload__error:before {
+  content:"";
+  background-color:#0000;
+  background-image:url("data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M8%2014C11.3137%2014%2014%2011.3137%2014%208C14%204.68629%2011.3137%202%208%202C4.68629%202%202%204.68629%202%208C2%2011.3137%204.68629%2014%208%2014Z'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%205V8.5'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%2011.5C8.41421%2011.5%208.75%2011.1642%208.75%2010.75C8.75%2010.3358%208.41421%2010%208%2010C7.58579%2010%207.25%2010.3358%207.25%2010.75C7.25%2011.1642%207.58579%2011.5%208%2011.5Z'%20fill='%23D50000'/%3e%3c/svg%3e");
+  background-repeat:no-repeat;
+  background-size:100%;
+  width:16px;
+  height:16px;
+  display:inline-block;
+  position:absolute;
+  top:0;
+  left:0;
+}
+
+.upload__error--label {
+  margin-top:8px;
+}
+
+.upload.upload--document .doc-upload-control.doc-upload-control--uploading .nitro-ui__FileUpload-module__fileItemIcon.nitro-ui__FileUpload-module__fileItemIconUploading,.upload.upload--document .doc-upload-control.doc-upload-control--uploading .nitro-ui__FileUpload-module__fileItemIcon.nitro-ui__FileUpload-module__fileItemIconUploading .nitro-ui__FileUpload-module__loadingIcon,.upload.upload--document .doc-upload-control.doc-upload-control--uploading .nitro-ui__FileUpload-module__fileItemIcon.nitro-ui__FileUpload-module__fileItemIconUploading .nitro-ui__FileUpload-module__loadingIcon:before,.upload.upload--document .doc-upload-control.doc-upload-control--uploading .nitro-ui__FileUpload-module__fileItemIcon.nitro-ui__FileUpload-module__fileItemIconUploading .nitro-ui__FileUpload-module__loadingIcon:after {
+  width:16px!important;
+  height:16px!important;
+}
+
+.doc-upload-control.nitro-ui__FileUpload-module__fileUpload,.doc-upload-control .nitro-ui__FileUpload-module__fileUpload {
+  padding:calc(10 * var(--px-unit-402));
+  border-radius:calc(27 * var(--px-unit-402))!important;
+  width:150px!important;
+  height:40px!important;
+  min-height:40px!important;
+}
+
+.doc-upload-control .nitro-ui__FileUpload-module__fileItemIconSuccess {
+  display:none!important;
+}
+
+.doc-upload-control .nitro-ui__FileUpload-module__fileItemIcon.nitro-ui__FileUpload-module__fileItemIconError {
+  flex-shrink:0;
+  width:24px!important;
+  height:24px!important;
+}
+
+.doc-upload-control .nitro-ui__FileUpload-module__fileItemIconSuccess+.nitro-ui__FileUpload-module__fileItemInfo,.doc-upload-control .nitro-ui__FileUpload-module__fileItemIconUploading+.nitro-ui__FileUpload-module__fileItemInfo {
+  padding-right:22px;
+}
+
+.doc-upload-control .nitro-ui__FileUpload-module__fileItemIconSuccess+.nitro-ui__FileUpload-module__fileItemInfo .nitro-ui__FileUpload-module__primaryText {
+  color:var(--nitro-form-sc-green)!important;
+}
+
+.doc-upload-control .nitro-ui__FileUpload-module__fileItemIconUploading+.nitro-ui__FileUpload-module__fileItemInfo .nitro-ui__FileUpload-module__primaryText {
+  color:var(--nitro-form-sc-blue)!important;
+}
+
+.upload .nitro-ui__FileUpload-module__fileUpload.doc-upload-control {
+  border:calc(1 * var(--px-unit-402)) solid var(--nitro-form-green-light-2-60);
+  background-color:unset;
+}
+
+.upload .nitro-ui__FileUpload-module__fileUpload.doc-upload-control.doc-upload-control--uploading,.upload .nitro-ui__FileUpload-module__fileUpload.doc-upload-control.nitro-ui__FileUpload-module__idle {
+  border:calc(1 * var(--px-unit-402)) solid var(--nitro-form-sc-blue);
+}
+
+.upload .doc-upload-control.nitro-ui__FileUpload-module__idle .nitro-ui__FileUpload-module__primaryText {
+  color:var(--nitro-form-sc-blue)!important;
+}
+
+.upload .doc-upload-control .nitro-ui__FileUpload-module__uploadZone {
+  justify-content:center;
+  align-items:center;
+  min-height:40px;
+  display:flex;
+}
+
+.upload .upload__idle-content {
+  align-items:center;
+  gap:6px;
+  display:inline-flex;
+}
+
+.upload .doc-upload-control [class*=FileUpload-module__uploadIcon] {
+  display:none!important;
+}
+
+.additional-document .selection-with-document-upload:last-of-type .upload.upload--document .upload__error {
+  margin-top:4px;
+}

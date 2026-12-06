@@ -1,0 +1,401 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.radioWithLabel .error-msg {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  padding-left:20px;
+  font-size:.875rem;
+  position:relative;
+}
+
+.radioWithLabel .error-msg:before {
+  content:"";
+  background-color:#0000;
+  background-image:url("data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M8%2014C11.3137%2014%2014%2011.3137%2014%208C14%204.68629%2011.3137%202%208%202C4.68629%202%202%204.68629%202%208C2%2011.3137%204.68629%2014%208%2014Z'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%205V8.5'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%2011.5C8.41421%2011.5%208.75%2011.1642%208.75%2010.75C8.75%2010.3358%208.41421%2010%208%2010C7.58579%2010%207.25%2010.3358%207.25%2010.75C7.25%2011.1642%207.58579%2011.5%208%2011.5Z'%20fill='%23D50000'/%3e%3c/svg%3e");
+  background-repeat:no-repeat;
+  background-size:100%;
+  width:16px;
+  height:16px;
+  display:inline-block;
+  position:absolute;
+  top:0;
+  left:0;
+}
+
+@media (width<=1023.98px) {
+  .radioWithLabel .error-msg {
+    margin-left:0;
+  }
+}
+
+.checkbox {
+  margin-bottom:40px;
+}
+
+.checkbox__account-name {
+  font-weight:700;
+}
+
+.checkbox__currency-label {
+  align-items:center;
+  gap:8px;
+  display:inline-flex;
+}
+
+.checkbox .nitro-ui__Checkbox-module__checkboxContainer:has(input[readonly]) {
+  cursor:not-allowed;
+}
+
+.checkbox .checkbox-container--wrap-label .nitro-ui__Checkbox-module__checkboxContainer:has(input[readonly]) .nitro-ui__Checkbox-module__checkboxIndicator {
+  --sc-green-main:var(--nitro-form-color-text-disabled);
+}
+
+.checkbox .checkbox__add-director-btn {
+  text-align:left;
+  color:#0473ea;
+  cursor:pointer;
+  float:right;
+  align-items:center;
+  width:430px;
+  font-size:16px;
+  display:flex;
+  position:relative;
+}
+
+.checkbox .checkbox__add-director-btn svg {
+  margin-right:20px;
+}
+
+.checkbox .checkbox__add-director-btn div span {
+  font-size:14px;
+}
+
+.checkbox .checkbox-container {
+  align-items:top;
+  justify-content:space-between;
+  gap:20px;
+  display:flex;
+}
+
+.checkbox .checkbox-container.checkbox-container--wrap-label {
+  align-items:flex-start;
+}
+
+.checkbox .checkbox-container.checkbox-container--wrap-label .nitro-ui__Checkbox-module__checkboxLabel {
+  align-items:center;
+  display:flex;
+}
+
+.checkbox .checkbox-container.checkbox-container--wrap-label>.checkbox_label {
+  min-width:0;
+  white-space:normal;
+  overflow-wrap:break-word;
+  max-inline-size:34ch;
+  line-height:1.5;
+}
+
+.checkbox .checkbox-container.checkbox-container--wrap-label>.nitro-ui__CheckboxGroup-module__checkboxGroup {
+  flex-shrink:0;
+}
+
+.checkbox .checkbox-container .checkbox-right-content,.checkbox .checkbox-container .nitro-ui__CheckboxGroup-module__checkboxGroup {
+  width:430px;
+}
+
+.checkbox .checkbox-container .checkbox_label {
+  color:var(--nitro-form-blue-dark-2-90);
+  background:0 0;
+  border:none;
+  outline:none;
+  margin-top:0;
+  padding:0;
+  font-size:.875rem;
+  font-weight:500;
+  display:block;
+}
+
+.checkbox .checkbox-container .checkbox__options {
+  flex-direction:column;
+  display:flex;
+}
+
+.checkbox .checkbox-container .nitro-ui__Checkbox-module__checkboxLabel {
+  color:var(--nitro-form-grey-black);
+  font-size:20px;
+  font-weight:400;
+}
+
+.checkbox .checkbox-container .checkbox__group--director {
+  width:100%;
+  display:block;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox_label {
+  font-family:SC Prosper Sans Medium;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__item {
+  margin-bottom:20px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director label.nitro-ui__Checkbox-module__checkboxContainer {
+  float:right;
+  width:430px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__row--director {
+  flex-wrap:wrap;
+  align-items:center;
+  width:62%;
+  margin:1% 38% 0;
+  display:flex;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__row--director label.nitro-ui__Checkbox-module__checkboxContainer {
+  flex:1;
+  gap:8px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__row--director label.nitro-ui__Checkbox-module__checkboxContainer .nitro-ui__Checkbox-module__checkboxLabel {
+  font-size:20px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__row--director .checkbox__edit-btn {
+  color:#0473ea;
+  font-size:16px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__row--director .checkbox__actions {
+  color:var(--nitro-black-600);
+  flex-basis:100%;
+  margin-left:40px;
+  font-size:.875rem;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .director-form__field {
+  align-items:center;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__director-form {
+  clear:both;
+  margin-top:40px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__director-form .checkbox__manual-director-title {
+  justify-content:space-between;
+  align-items:center;
+  margin:20px 0 12px;
+  display:flex;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__director-form .checkbox__manual-director-title label {
+  flex:1;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__director-form .checkbox__manual-director-title button {
+  color:var(--nitro-form-error-red-70-base);
+  cursor:pointer;
+  margin-left:12px;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__options .checkbox__options_item {
+  padding:20px 0;
+  position:relative;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__options .checkbox__options_item:first-child {
+  padding-top:0!important;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__options .checkbox__options_item .checkbox__edit-btn {
+  color:#0473ea;
+  cursor:pointer;
+  position:absolute;
+  top:0;
+  right:0;
+}
+
+.checkbox .checkbox-container .checkbox__group--director .checkbox__options_item:has(.profile-form-container) {
+  padding:20px 0 0!important;
+}
+
+.checkbox .checkbox-container .director-info__input-wrapper {
+  width:calc(65% - 20px);
+}
+
+.checkbox .checkbox-container .director-info__actions {
+  gap:20px;
+  display:flex;
+}
+
+.checkbox .checkbox-container .director-info__actions label {
+  width:35%;
+}
+
+.checkbox .checkbox-container .director-info__actions button {
+  width:48%;
+}
+
+.checkbox .checkbox-container .director-info__btn--save {
+  justify-content:flex-end;
+  gap:20px;
+  display:flex;
+}
+
+.checkbox .checkbox-container .director-info__btn--save button {
+  width:62%;
+  margin:15px 10px 10px;
+}
+
+.checkbox .checkbox-container .checkbox__pending-form {
+  width:100%;
+  margin-top:40px;
+}
+
+.checkbox .checkbox-container .group label {
+  flex-direction:column;
+  width:65%;
+  display:flex;
+}
+
+.checkbox .checkbox-container .gstusername_container {
+  flex-direction:row;
+  align-items:center;
+  margin-top:.5rem;
+  display:flex;
+}
+
+.checkbox .checkbox-container .gstusername_container Input {
+  margin-bottom:0;
+  margin-right:.5rem;
+}
+
+.checkbox .checkbox-container .gstusername_container .gstin_button {
+  align-self:center;
+}
+
+.checkbox .checkbox-container:has(.checkbox__pending-form) {
+  display:block;
+}
+
+.checkbox .error-msg {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  padding-left:20px;
+  font-size:.875rem;
+  position:relative;
+}
+
+.checkbox .error-msg:before {
+  content:"";
+  background-color:#0000;
+  background-image:url("data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M8%2014C11.3137%2014%2014%2011.3137%2014%208C14%204.68629%2011.3137%202%208%202C4.68629%202%202%204.68629%202%208C2%2011.3137%204.68629%2014%208%2014Z'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%205V8.5'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%2011.5C8.41421%2011.5%208.75%2011.1642%208.75%2010.75C8.75%2010.3358%208.41421%2010%208%2010C7.58579%2010%207.25%2010.3358%207.25%2010.75C7.25%2011.1642%207.58579%2011.5%208%2011.5Z'%20fill='%23D50000'/%3e%3c/svg%3e");
+  background-repeat:no-repeat;
+  background-size:100%;
+  width:16px;
+  height:16px;
+  display:inline-block;
+  position:absolute;
+  top:0;
+  left:0;
+}
+
+.checkbox .nitro-ui__Checkbox-module__checkboxIndicator {
+  width:calc(22 * var(--px-unit-402))!important;
+  height:calc(22 * var(--px-unit-402))!important;
+}
+
+@media (width<=1023.98px) {
+  .checkbox .checkbox__add-director-btn {
+    float:none;
+    width:auto;
+    margin-left:0;
+  }
+
+  .checkbox .checkbox-container {
+    flex-wrap:wrap;
+  }
+
+  .checkbox .checkbox-container .checkbox__options {
+    display:block;
+  }
+
+  .checkbox .checkbox-container .checkbox_label,.checkbox .checkbox-container .nitro-ui__CheckboxGroup-module__checkboxGroup {
+    width:100%;
+  }
+
+  .checkbox .checkbox-container .error-msg {
+    margin-left:0;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director label {
+    margin-bottom:20px;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .checkbox__item .checkbox__row--director {
+    margin-left:0;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .checkbox__item .checkbox__row--director label {
+    margin-bottom:0;
+  }
+
+  .checkbox .checkbox-container .checkbox__director-form {
+    margin-top:30px;
+  }
+
+  .checkbox .checkbox-container .checkbox__director-form .director-form .director-form__field {
+    flex-wrap:wrap;
+  }
+
+  .checkbox .checkbox-container .checkbox__director-form .director-form .director-form__field label,.checkbox .checkbox-container .checkbox__director-form .director-form .director-form__field .director-info__input-wrapper,.checkbox .checkbox-container .director-info__btn--save button {
+    width:100%;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director label.nitro-ui__Checkbox-module__checkboxContainer {
+    float:inherit;
+    width:100%;
+    margin-bottom:0;
+  }
+}
+
+@media (width>=1440px) {
+  .checkbox .checkbox-container .checkbox-right-content {
+    width:685px;
+  }
+
+  .checkbox .checkbox-container .nitro-ui__CheckboxGroup-module__checkboxGroup {
+    width:685px!important;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director label.nitro-ui__Checkbox-module__checkboxContainer {
+    width:685px;
+  }
+}
+
+@media (width<=1023.98px) {
+  .checkbox .checkbox-container .checkbox__group--director {
+    width:100%;
+  }
+}
+
+@media (width>=1440px) {
+  .checkbox .checkbox-container .checkbox__group--director {
+    width:100%!important;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .profile-form-container .profile-form:last-child .profile-form-field button,.checkbox .checkbox-container .checkbox__group--director .profile-form-field-wrapper {
+    width:685px;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .selection .selection-container .selection-right-content,.checkbox .checkbox-container .checkbox__group--director .address-component .nitro-ui__BasicInput-module__container .nitro-ui__BasicInput-module__inputWithCount {
+    width:685px!important;
+  }
+}
+
+.error-msg {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:.5rem;
+  margin-left:0;
+  font-size:.875rem;
+}

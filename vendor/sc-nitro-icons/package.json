@@ -1,0 +1,17 @@
+{
+  "name": "sc-nitro-icons",
+  "version": "1.25.0",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "default": "./dist/index.mjs"
+    },
+    "./dist/generated/icons/*": "./dist/generated/icons/*.mjs",
+    "./dist/*": "./dist/*"
+  }
+}

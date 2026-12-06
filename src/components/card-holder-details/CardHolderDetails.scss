@@ -1,0 +1,53 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.card-holder-details__row+.card-holder-details__row {
+  margin-top:40px;
+}
+
+.card-holder-details__heading {
+  font-size:inherit;
+  margin:0 0 8px;
+  font-weight:600;
+}
+
+.card-holder-details__add,.card-holder-details__delete {
+  color:var(--nitro-form-sc-blue);
+  text-align:left;
+  align-items:center;
+  gap:8px;
+  width:430px;
+  margin-bottom:40px;
+  margin-left:auto;
+  display:flex;
+}
+
+.card-holder-details__delete {
+  color:var(--nitro-red);
+}
+
+.card-holder-details__add-icon,.card-holder-details__delete-icon {
+  flex-shrink:0;
+  width:24px;
+  height:24px;
+}
+
+@media (width<=1023.98px) {
+  .card-holder-details__add,.card-holder-details__delete {
+    width:100%;
+    margin-left:0;
+  }
+}
+
+@media (width>=1440px) {
+  .card-holder-details__add,.card-holder-details__delete {
+    width:685px;
+  }
+}
+
+.stage-header {
+  color:#0b56a8;
+  margin-bottom:16px;
+  font-family:SC Prosper Sans Medium;
+  font-size:20px;
+  font-weight:500;
+}

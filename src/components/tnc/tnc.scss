@@ -1,0 +1,184 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.nitro-ui__Drawer-module__drawerOverlay .tnc__pdf-drawer {
+  height:inherit!important;
+}
+
+.tnc_documents_wrapper {
+  opacity:1;
+  flex-direction:column;
+  width:100%;
+  display:flex;
+}
+
+.tnc_documents_wrapper .tnc_list_item {
+  opacity:1;
+  border-bottom:1px solid #e5e5e5;
+  width:100%;
+  margin-bottom:20px;
+  padding:0 8px 20px;
+  position:relative;
+}
+
+.tnc_documents_wrapper .tnc_subtitle {
+  --tnc-vector-offset-top:1px;
+  --tnc-stroke-color:var(--nitro-form-grey-80);
+  padding:5px 0 0 25px;
+  display:inline-block;
+  position:relative;
+}
+
+.tnc_documents_wrapper .tnc_subtitle:before {
+  content:"";
+  width:18px;
+  height:18px;
+  top:calc(3px + var(--tnc-vector-offset-top));
+  border:1px solid var(--tnc-stroke-color);
+  background:var(--sc-white-main);
+  opacity:1;
+  box-sizing:border-box;
+  border-radius:50%;
+  position:absolute;
+  left:0;
+}
+
+.tnc_documents_wrapper .tnc_subtitle:after {
+  content:"";
+  width:8px;
+  height:5px;
+  top:calc(8px + var(--tnc-vector-offset-top));
+  border-left:1px solid var(--tnc-stroke-color);
+  border-bottom:1px solid var(--tnc-stroke-color);
+  opacity:1;
+  box-sizing:border-box;
+  position:absolute;
+  left:5px;
+  transform:rotate(315deg);
+}
+
+.tnc_documents_wrapper .tnc_subtitle_pending {
+  color:var(--nitro-form-grey-80);
+}
+
+.tnc_documents_wrapper .tnc_subtitle_checked {
+  --tnc-stroke-color:var(--nitro-form-green-dark-1-80);
+  color:var(--tnc-stroke-color);
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__drawerItem,.tnc__pdf-drawer [class*=Drawer-module__drawerItem] {
+  color:var(--nitro-form-grey-black)!important;
+  margin:0!important;
+  padding:0!important;
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__drawerTitleWrapper {
+  align-items:center;
+  min-height:55px;
+  font-weight:700;
+  padding:5px 58px 5px 24px!important;
+  display:flex!important;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution,.tnc__pdf-drawer .tnc__content.tnc-aadhaar,.tnc__pdf-drawer .tnc__content.tnc-ckycr,.tnc__pdf-drawer .tnc__content.tnc-upi,.tnc__pdf-drawer .tnc__content.tnc-sla,.tnc__pdf-drawer .tnc__content.tnc-standard-terms,.tnc__pdf-drawer .tnc__content.tnc-country-supplement,.tnc__pdf-drawer .tnc__content.tnc-rcs {
+  overflow-wrap:anywhere;
+  font-size:.875rem;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution div,.tnc__pdf-drawer .tnc__content.tnc-aadhaar div,.tnc__pdf-drawer .tnc__content.tnc-ckycr div,.tnc__pdf-drawer .tnc__content.tnc-upi div,.tnc__pdf-drawer .tnc__content.tnc-sla div,.tnc__pdf-drawer .tnc__content.tnc-standard-terms div,.tnc__pdf-drawer .tnc__content.tnc-country-supplement div,.tnc__pdf-drawer .tnc__content.tnc-rcs div {
+  margin:10px 0;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-aadhaar ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-ckycr ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-upi ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-sla ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-standard-terms ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-country-supplement ul.tnc_sub_list li,.tnc__pdf-drawer .tnc__content.tnc-rcs ul.tnc_sub_list li {
+  padding:10px 15px;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution ul li,.tnc__pdf-drawer .tnc__content.tnc-aadhaar ul li,.tnc__pdf-drawer .tnc__content.tnc-ckycr ul li,.tnc__pdf-drawer .tnc__content.tnc-upi ul li,.tnc__pdf-drawer .tnc__content.tnc-sla ul li,.tnc__pdf-drawer .tnc__content.tnc-standard-terms ul li,.tnc__pdf-drawer .tnc__content.tnc-country-supplement ul li,.tnc__pdf-drawer .tnc__content.tnc-rcs ul li {
+  padding:10px 0;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-aadhaar ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-ckycr ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-upi ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-sla ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-standard-terms ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-country-supplement ul.tnc_order_list li,.tnc__pdf-drawer .tnc__content.tnc-rcs ul.tnc_order_list li {
+  padding:10px 0;
+  list-style:inside;
+}
+
+.tnc__pdf-drawer .tnc__content.tnc-resolution li,.tnc__pdf-drawer .tnc__content.tnc-aadhaar li,.tnc__pdf-drawer .tnc__content.tnc-ckycr li,.tnc__pdf-drawer .tnc__content.tnc-upi li,.tnc__pdf-drawer .tnc__content.tnc-sla li,.tnc__pdf-drawer .tnc__content.tnc-standard-terms li,.tnc__pdf-drawer .tnc__content.tnc-country-supplement li,.tnc__pdf-drawer .tnc__content.tnc-rcs li {
+  padding:10px 0;
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__drawerContentWrapper {
+  padding:0;
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__drawerContentWrapper .nitro-ui__ScrollPercentageCard-module__content {
+  padding:20px;
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__drawerContentWrapper .nitro-ui__ScrollPercentageCard-module__content .tncTitle {
+  font-family:SC Prosper Sans Medium;
+  font-size:20px;
+}
+
+.tnc__pdf-drawer .nitro-ui__Drawer-module__closeIcon {
+  cursor:pointer;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card.tnc__scroll-card--complete .nitro-ui__CurvedButton-module__curvedButton:before {
+  width:100%;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card.tnc__scroll-card--complete>:first-child {
+  scrollbar-width:none;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card.tnc__scroll-card--complete>:first-child::-webkit-scrollbar {
+  width:0;
+  display:none;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card .nitro-ui__ScrollPercentageCard-module__progress-button-container {
+  padding:10px!important;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card .nitro-ui__ScrollPercentageCard-module__progress-button-container .nitro-ui__CurvedButton-module__curvedButton {
+  cursor:pointer;
+  max-width:100%;
+  background:var(--nitro-blue-20)!important;
+  color:var(--nitro-form-grey-black)!important;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card .nitro-ui__ScrollPercentageCard-module__progress-button-container .nitro-ui__CurvedButton-module__curvedButton .tnc__accept-label {
+  display:flex!important;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card .nitro-ui__ScrollPercentageCard-module__progress-button-container .nitro-ui__CurvedButton-module__curvedButton .tnc__accept-label svg {
+  margin-right:10px!important;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card .nitro-ui__ScrollPercentageCard-module__progress-button-container .nitro-ui__CurvedButton-module__scrollCompleted {
+  display:none;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card>:first-child {
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
+  scrollbar-color:var(--nitro-black-600) #f1f1f1;
+  flex:auto;
+  min-height:0;
+  margin-top:65px;
+  overflow:hidden scroll;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card>:first-child::-webkit-scrollbar {
+  -webkit-appearance:none;
+  width:8px;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card>:first-child::-webkit-scrollbar-thumb {
+  background:var(--nitro-black-600);
+  border-radius:4px;
+  min-height:40px;
+}
+
+.nitro-ui__ScrollPercentageCard-module__scroll-percentage-card.tnc__scroll-card>:first-child::-webkit-scrollbar-track {
+  background:#f1f1f1;
+}

@@ -1,0 +1,22 @@
+{
+  "GST_ADDRESS": {
+    "REGEX": {
+      "ADDRESS": "^[\\p{L}\\p{M}\\p{N}\\s,./#()'&-]+$",
+      "CITY": "^[\\p{L}\\p{M}\\s,.'-]+$"
+    },
+    "ERRORS": {
+      "REGISTERED_ADDRESS": "Select a registered address.",
+      "SAME_MAILING_ADDRESS": "Select whether this is also your mailing address.",
+      "MAILING_ADDRESS": "Complete your mailing address.",
+      "GST_LOCATION": "Enter the GST location.",
+      "GST_LOCATION_INVALID": "GST location must be between 3 and 100 characters.",
+      "GST_TRAILING_SPACE": "GST number should not have leading or trailing spaces.",
+      "GST_INVALID_CHARACTERS": "GST number should not have any special characters.",
+      "GST_DEFAULT_ERROR": "Please enter valid GST number.",
+      "GST_FORMAT_ERROR": "Please enter GST in the correct format - 15 characters.",
+      "SAVE_FAILED": "Unable to save the GST address. Please try again.",
+      "DELETE_FAILED": "Unable to delete the GST address. Please try again.",
+      "UNSAVED_ADDRESS": "Complete and save the added address before continuing."
+    }
+  }
+}

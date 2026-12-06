@@ -1,0 +1,81 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.additional-document {
+  margin-bottom:40px;
+}
+
+.additional-document .selection-with-document-upload {
+  gap:20px;
+  margin-bottom:40px;
+  display:flex;
+}
+
+.additional-document .selection-with-document-upload:last-of-type .upload.upload--document {
+  min-height:40px;
+}
+
+.additional-document .selection-with-document-upload .selection .selection-container {
+  justify-content:flex-start;
+  gap:0;
+}
+
+.additional-document .selection-with-document-upload__left {
+  flex:auto;
+  min-width:0;
+}
+
+.additional-document .selection-with-document-upload__left .selection {
+  margin-bottom:0;
+}
+
+.additional-document .selection-with-document-upload__right {
+  flex:0 0 216px;
+  width:216px;
+}
+
+.additional-document .selection-with-document-upload__right .upload {
+  margin-bottom:0;
+}
+
+.additional-document .selection-with-document-upload__right .upload__control-wrapper {
+  flex:0 0 216px;
+  width:216px;
+}
+
+.additional-document .selection-with-document-upload__right .upload__file-wrapper {
+  justify-content:flex-end;
+  gap:6px;
+}
+
+.additional-document .selection-with-document-upload__right .upload__remove-pile {
+  margin-right:0;
+}
+
+.additional-document__other-document-row {
+  margin-top:16px;
+}
+
+.additional-document__other-document-row label {
+  width:100%;
+}
+
+.additional-document__add-btn {
+  color:var(--nitro-form-sc-blue);
+  border-bottom:1px solid #e5e5e5;
+  align-items:center;
+  gap:8px;
+  width:100%;
+  padding-bottom:40px;
+  display:flex;
+}
+
+.additional-document__add-btn:before {
+  content:"";
+  background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAGtJREFUeAHdUjEOgDAIPLTujv7GL5m+wBcYv+RvdHN3wOJgwoI2JrbpJaRDjwMOgKxR+XVoQlgcZwqAWsZDEXxEegG6lYJZMrP+pf56mRedxPsxdbPqoEYMXrKd30YJi1PAFsxLFLdj7f0fJ4hSE3zz7t7LAAAAAElFTkSuQmCC);
+  background-position:50%;
+  background-repeat:no-repeat;
+  background-size:24px 24px;
+  width:24px;
+  height:24px;
+  display:inline-block;
+}

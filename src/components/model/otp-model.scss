@@ -1,0 +1,134 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.overlay {
+  z-index:99;
+  background-color:#0006;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  display:flex;
+  position:fixed;
+  inset:0;
+}
+
+.overlay .otp {
+  background-color:var(--sc-white-main);
+  text-align:center;
+  border-radius:43px 24px 55px 35px;
+  width:540px;
+  padding:40px;
+  position:relative;
+}
+
+.overlay .otp .otp__header {
+  justify-content:flex-end;
+  display:flex;
+}
+
+.overlay .otp .otp__header .otp__close {
+  cursor:pointer;
+  background:url("data:image/svg+xml,%3csvg%20width='24'%20height='24'%20viewBox='0%200%2024%2024'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M18.75%205.25L5.25%2018.75'%20stroke='%23858687'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M18.75%2018.75L5.25%205.25'%20stroke='%23858687'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3c/svg%3e") 50%/cover no-repeat;
+  width:24px;
+  height:24px;
+  position:absolute;
+  top:16px;
+  right:16px;
+}
+
+.overlay .otp .otp__body {
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  display:flex;
+}
+
+.overlay .otp .otp__body .otp__logo {
+  background:url("data:image/svg+xml,%3csvg%20width='240'%20height='240'%20viewBox='0%200%20240%20240'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cmask%20id='mask0_24388_102406'%20style='mask-type:alpha'%20maskUnits='userSpaceOnUse'%20x='37'%20y='38'%20width='166'%20height='165'%3e%3ccircle%20cx='120.016'%20cy='120.289'%20r='82.2801'%20transform='rotate(1.02892%20120.016%20120.289)'%20fill='%23D9D9D9'/%3e%3c/mask%3e%3cg%20mask='url(%23mask0_24388_102406)'%3e%3ccircle%20cx='120.016'%20cy='120.289'%20r='82.2801'%20transform='rotate(1.02892%20120.016%20120.289)'%20fill='%230B56A8'/%3e%3ccircle%20cx='120.016'%20cy='120.289'%20r='67.9874'%20transform='rotate(1.02892%20120.016%20120.289)'%20stroke='%23C3DEFA'%20stroke-width='8.99492'/%3e%3c/g%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M104.375%20101.25C104.375%2092.6206%20111.371%2085.625%20120%2085.625C128.629%2085.625%20135.625%2092.6206%20135.625%20101.25V107.5H126.25V101.25C126.25%2097.7982%20123.452%2095%20120%2095C116.548%2095%20113.75%2097.7982%20113.75%20101.25V107.5H104.375V101.25Z'%20fill='white'/%3e%3cpath%20d='M139.438%20113.75C141.647%20113.75%20143.438%20115.541%20143.438%20117.75V144.125C143.438%20146.334%20141.647%20148.125%20139.438%20148.125H100.562C98.3534%20148.125%2096.5625%20146.334%2096.5625%20144.125V117.75C96.5625%20115.541%2098.3534%20113.75%20100.562%20113.75H139.438ZM120%20124.688C116.548%20124.688%20113.75%20127.486%20113.75%20130.938C113.75%20134.389%20116.548%20137.188%20120%20137.188C123.452%20137.188%20126.25%20134.389%20126.25%20130.938C126.25%20127.486%20123.452%20124.688%20120%20124.688Z'%20fill='%2392E773'/%3e%3c/svg%3e") 50%/cover no-repeat;
+  width:204px;
+  height:204px;
+}
+
+.overlay .otp .otp__body .otp__content .otp__title {
+  color:var(--nitro-form-blue-dark-2-90);
+  margin-bottom:16px;
+  font-family:SC Prosper Sans Regular;
+  font-size:30px;
+  font-weight:700;
+}
+
+.overlay .otp .otp__body .otp__content .otp__description {
+  color:var(--nitro-form-blue-dark-2-90);
+  margin-bottom:20px;
+  font-size:16px;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs {
+  margin-bottom:22px;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .otp__error-desc {
+  color:var(--nitro-red);
+  font-size:16px;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs>div:first-child {
+  justify-content:center;
+  display:flex;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .inputOtp {
+  min-width:30px;
+  max-width:45px;
+  height:42px;
+  color:var(--nitro-form-grey-black);
+  border:0;
+  border-radius:0;
+  font-family:SC Prosper Sans Regular;
+  font-size:24px;
+  font-weight:400;
+  line-height:32px;
+  border-bottom:1.5px solid var(--nitro-form-grey-50)!important;
+  width:auto!important;
+  padding:0!important;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .inputOtp:focus {
+  border-bottom:3px solid var(--nitro-form-sc-green)!important;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .inputOtp:disabled {
+  background:0 0;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .inputOtp.data-filled {
+  border-bottom:1.5px solid var(--nitro-form-sc-green)!important;
+}
+
+.overlay .otp .otp__body .otp__content .otp__inputs .inputOtp.inputOtp-error {
+  border-bottom:1.5px solid var(--nitro-red)!important;
+}
+
+.overlay .otp .otp__body .otp__content .otp__resend {
+  color:var(--nitro-form-grey-80);
+  cursor:pointer;
+  font-size:16px;
+}
+
+.overlay .otp .otp__body .otp__content .otp__resend.otp__resend--enabled {
+  color:var(--nitro-form-sc-blue);
+}
+
+.overlay .otp .otp__body .otp__content .otp__resend:disabled {
+  cursor:not-allowed;
+  opacity:.6;
+}
+
+.overlay .otp .otp__body .otp__content .otp__resend:hover:not(:disabled) {
+  text-decoration:underline;
+}
+
+@media (width<=768px) {
+  .overlay .otp {
+    margin:25px;
+  }
+}

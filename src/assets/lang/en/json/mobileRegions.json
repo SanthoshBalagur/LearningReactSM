@@ -1,0 +1,72 @@
+{
+  "MOBILE_REGIONS": [
+    {
+      "code": "+84",
+      "flag": "VietnamRectangle",
+      "id": "vn",
+      "name": "Vietnam"
+    },
+    {
+      "code": "+65",
+      "flag": "SingaporeRectangle",
+      "id": "sg",
+      "name": "Singapore"
+    },
+    {
+      "code": "+852",
+      "flag": "HongKongRectangle",
+      "id": "hk",
+      "name": "Hong Kong"
+    },
+    {
+      "code": "+86",
+      "flag": "ChinaRectangle",
+      "id": "cn",
+      "name": "China"
+    },
+    {
+      "code": "+44",
+      "flag": "UKRectangle",
+      "id": "gb",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "+1",
+      "flag": "USRectangle",
+      "id": "us",
+      "name": "United States"
+    },
+    {
+      "code": "+91",
+      "flag": "IndiaRectangle",
+      "id": "in",
+      "name": "India"
+    }
+  ],
+  "CURRENCY": [
+    {
+      "code": "INR",
+      "name": " ",
+      "id": "inr"
+    },
+    {
+      "code": "USD",
+      "name": " ",
+      "id": "usd"
+    }
+  ],
+  "COUNTRY_FLAG_MAP": {
+    "vn": "VietnamRectangle",
+    "sg": "SingaporeRectangle",
+    "hk": "HongKongRectangle",
+    "cn": "ChinaRectangle",
+    "gb": "UKRectangle",
+    "us": "USRectangle",
+    "in": "IndiaRectangle"
+  },
+  "COUNTRY_CODE": {
+    "PLUSE_NINE_ONE": "+91",
+    "HYPHEN": "-",
+    "MASK_REGEX": "(\\d{5})(\\d+)"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "FOOTER": {
+    "CONTINUE": "Continue",
+    "ACCEPT_AND_CONTINUE": "Accept and Continue",
+    "REJECT": "I reject",
+    "GOT_IT": "Got it",
+    "SEARCH": "Search"
+  },
+  "OTP_VERIFICATION": {
+    "TITLE": "Mobile OTP Authentication",
+    "DESCRIPTION": "Enter the 6-digit OTP that was sent to",
+    "RESEND_OTP": "Resend code",
+    "ARIA_LABEL": "Close OTP modal",
+    "SIX": 6,
+    "TWENTY": 20,
+    "ZERO": 0,
+    "ONE": 1,
+    "FOUR": 4,
+    "INTERVAL": 1000,
+    "REGEX": "/([+\\d]+)-?(\\d{5})(\\d+)/"
+  },
+  "THANK_YOU": {
+    "PROCCESSING_APPLICATION": "We're processing your application.",
+    "HEADING": "What’s Next?",
+    "SOLE_PROP_TITLE": "We will be in touch for the application outcome.",
+    "FIRST_DIRECTOR_TITLE": "An email will be sent to you and other owners/ directors.",
+    "SECOND_DIRECTOR_TITLE": "We will be in touch with all owners / directors for the application outcome.",
+    "REVIEW_TITLE": "Other directors’ to review",
+    "REVIEW_CONTENT": "Other directors to verify their details,review and agree with the application.",
+    "PROCESSING_TITLE": "Processing application",
+    "PROCESSING_CONTENT": "All directors will be informed of the application outcome.",
+    "REF_ID": "Ref.ID"
+  },
+  "TNC_ACKNOWLEDGEMENT": {
+    "TITLE": "Summary",
+    "POINTS": [
+      "You confirm all information provided is accurate and up to date.",
+      "You consent to identity and compliance checks required for onboarding.",
+      "You agree to proceed with CKYCR verification before account activation."
+    ],
+    "CHECKBOX_TEXT": "I have read and accept the Terms and Conditions."
+  },
+  "DOCUMENT_UPLOAD": {
+    "NOTE": "Supported file formats - .pdf, .png, .jpg - max file size allowed is 5MB"
+  },
+  "BUSINESS": {
+    "ADD_SECONDARY_INDUSTRY": "Add Secondary Industry (optional)",
+    "DRAWER_TEXT": {
+      "UPDATE": "Update",
+      "CONFIRM": "Confirm",
+      "EDIT_ARIA_LABEL": "{label} (tap to edit)"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "MOBILE_NUMBER_DEFAULT_ERROR": "Please make sure your Mobile number is correct",
+  "EMAIL_DEFAULT_ERROR": "Please make sure your email address is correct",
+  "INVALID_OTP": "The OTP you entered is invalid. Please try again.",
+  "PAN_TRAILING_SPACE": "PAN number should not have leading or trailing spaces.",
+  "PAN_INVALID_CHARACTERS": "PAN number should not have any special characters.",
+  "PAN_DEFAULT_ERROR": "Please enter valid PAN number.",
+  "PAN_FORMAT_ERROR": "Please enter PAN in the correct format - 8 characters.",
+  "CARD_HOLDER_NAME_ERROR": "Name must contain only letters and spaces",
+  "OTHER_PURPOSE_OF_ACCOUNT_REQUIRED": "Details cannot be empty",
+  "VERIFY": {
+    "REVIEW_CODE": "Please enter the review code to proceed.",
+    "REVIEW_CODE_INVALID": "The review code you entered is invalid. Please try again."
+  },
+  "ACKNOWLEDGEMENT": {
+    "DEFAULT_ERROR": "Please read and accept the Terms and Conditions."
+  }
+}

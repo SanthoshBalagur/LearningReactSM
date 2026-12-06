@@ -1,0 +1,51 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.review-code-container {
+  margin-bottom:40px;
+}
+
+.review-code-container .nitro-ui__PinInput-module__pinInputWrapper {
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:20px;
+  max-width:100%;
+  margin-bottom:40px;
+  display:flex;
+}
+
+.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__PinInput-module__pinLabel+div {
+  width:430px;
+}
+
+.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer {
+  width:100%;
+}
+
+.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer .nitro-ui__error-message-module__errorMessage {
+  width:430px;
+  margin:0 0 0 auto;
+}
+
+.review-code-container .loader {
+  margin-top:.5rem;
+}
+
+@media (width<=1023.98px) {
+  .review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__PinInput-module__pinLabel,.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__PinInput-module__pinLabel+div,.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer,.review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer .nitro-ui__error-message-module__errorMessage {
+    width:100%!important;
+  }
+}
+
+@media (width>=1440px) {
+  .review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__PinInput-module__pinLabel+div {
+    width:685px;
+  }
+
+  .review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer {
+    width:100%;
+  }
+
+  .review-code-container .nitro-ui__PinInput-module__pinInputWrapper .nitro-ui__error-message-module__errorContainer .nitro-ui__error-message-module__errorMessage {
+    width:685px;
+  }
+}

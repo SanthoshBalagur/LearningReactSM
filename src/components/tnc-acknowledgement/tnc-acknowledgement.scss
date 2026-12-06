@@ -1,0 +1,50 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.tnc-acknowledgement {
+  margin-bottom:40px;
+}
+
+.tnc-acknowledgement .tnc-acknowledgement__mandate-text {
+  color:var(--nitro-form-grey-black);
+}
+
+.tnc-acknowledgement .tnc-acknowledgement__content .nitro-ui__SimpleCard-module__borderedBox {
+  padding:calc(18 * var(--px-unit-402));
+}
+
+.tnc-acknowledgement .tnc-acknowledgement__content .nitro-ui__SimpleCard-module__title {
+  color:var(--sc-blue-dark2);
+  font-size:18px;
+}
+
+.tnc-acknowledgement .tnc-acknowledgement__content .nitro-ui__SimpleCard-module__content {
+  font-size:16px;
+}
+
+.tnc-acknowledgement .nitro-ui__TermCondition-module__termConditionContainer {
+  padding-top:40px;
+}
+
+.tnc-acknowledgement .error {
+  color:var(--nitro-form-error-red-70-base);
+  margin:4px auto 0;
+  padding-left:20px;
+  font-size:.75rem;
+  line-height:1.5;
+  display:block;
+  position:relative;
+}
+
+.tnc-acknowledgement .error:before {
+  content:"";
+  background-color:#0000;
+  background-image:url("data:image/svg+xml,%3csvg%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M8%2014C11.3137%2014%2014%2011.3137%2014%208C14%204.68629%2011.3137%202%208%202C4.68629%202%202%204.68629%202%208C2%2011.3137%204.68629%2014%208%2014Z'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%205V8.5'%20stroke='%23D50000'%20stroke-linecap='round'%20stroke-linejoin='round'/%3e%3cpath%20d='M8%2011.5C8.41421%2011.5%208.75%2011.1642%208.75%2010.75C8.75%2010.3358%208.41421%2010%208%2010C7.58579%2010%207.25%2010.3358%207.25%2010.75C7.25%2011.1642%207.58579%2011.5%208%2011.5Z'%20fill='%23D50000'/%3e%3c/svg%3e");
+  background-repeat:no-repeat;
+  background-size:100%;
+  width:16px;
+  height:16px;
+  display:inline-block;
+  position:absolute;
+  top:0;
+  left:0;
+}

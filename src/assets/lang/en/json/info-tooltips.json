@@ -1,0 +1,54 @@
+{
+  "approveSignatureContent": {
+    "name": "approveSignatureContent",
+    "header_content": "Approving Signatory (AP)",
+    "subheader_content": "Approving Signatory (AP) AP will be provided with Administrator, Viewer, Operator and Authoriser roles in Straight2Bank (S2B). For business owners stated as non-AP, they will not be provided with the S2B access.",
+    "bodyheader": "User Role Definitions:",
+    "bodyheader1": "Administrator:",
+    "admin_content": " Has overall administrative management of the account on S2B, including creating, modifying, removing other user roles and their service entitlement, as well as approving the token management for transactions authorisation.",
+    "bodyheader2": "Viewer:",
+    "viewer_content": " Can only view the S2B account details and transactions.",
+    "bodyheader3": "Operator:",
+    "operator_content": " Can create and operate S2B account, making all types of payment transactions and inquiries",
+    "bodyheader4": "Authoriser:",
+    "authoriser_content": " Has the power to authorise or disapprove transactions involving the S2B account.",
+    "authoriser_content_sub": " To make any changes (e.g. user role), please use the Bank’s S2B Maintenance Form found on the Bank’s website."
+  },
+  "sanctions": {
+    "name": "brn",
+    "header_content": "Economic Sanction",
+    "subheader_content": "Countries/territories or parties* subject to economic sanctions:",
+    "body_content": [
+      "Republic of Cuba",
+      " Islamic Republic of Iran",
+      "Syrian Arab Republic",
+      "Democratic People’s Republic of Korea",
+      "Occupied Ukraine territory (Crimea, Sevastopol, Donetsk, Luhansk, Zaporizhian and Kherson)",
+      "The Russian Federation",
+      "The Bolivarian Republic of Venezuela",
+      "The Republic of Belarus"
+    ],
+    "body_subcontent": "*Parties listed as targets by the United Kingdom (UK), the European Union (EU), the United States (US) or the United Nations (UN); or parties which are 50% or more owned (individually or in aggregate) or controlled by the aforementioned listed parties",
+    "buttons": [
+      "OK"
+    ]
+  },
+  "pep": {
+    "name": "pep",
+    "header_content": "Political Exposure",
+    "subheader_content": "Who is defined as a Politically Exposed Person?",
+    "body_content": [
+      "A Politically Exposed Person is defined as a senior official in the executive, legislative, administrative, military or judicial branches of a government, the head of a government agency, a member of a ruling royal family, whether or not elected, a senior official of a major political party, or a senior executive of a government-owned or government-funded corporation, institution or charity. "
+    ],
+    "body_subcontent": "This also includes the immediate family of a Politically Exposed Person and any Close Associate or relative of a Politically Exposed Person.",
+    "buttons": [
+      "OK"
+    ]
+  },
+  "referredByCsp": {
+    "header_content": "What is a Corporate Service Provider?"
+  },
+  "greenCardHolder": {
+    "header_content": "Green Card Holder"
+  }
+}

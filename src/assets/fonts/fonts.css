@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'SC Prosper Sans Regular';
+  font-weight: 400;
+  font-style: normal;
+  src:
+    local('SC Prosper Sans Regular'),
+    local('Roboto'),
+    local('Helvetica Neue'),
+    local('Arial');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SC Prosper Sans Medium';
+  font-weight: 500;
+  font-style: normal;
+  src:
+    local('SC Prosper Sans Medium'),
+    local('Roboto Medium'),
+    local('Roboto'),
+    local('Helvetica Neue'),
+    local('Arial');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SC Prosper Sans Bold';
+  font-weight: 700;
+  font-style: normal;
+  src:
+    local('SC Prosper Sans Bold'),
+    local('Roboto Bold'),
+    local('Roboto'),
+    local('Helvetica Neue Bold'),
+    local('Arial Bold');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SC Prosper Sans Light';
+  font-weight: 300;
+  font-style: normal;
+  src:
+    local('SC Prosper Sans Light'),
+    local('Roboto Light'),
+    local('Roboto'),
+    local('Helvetica Neue Light'),
+    local('Arial');
+  font-display: swap;
+}

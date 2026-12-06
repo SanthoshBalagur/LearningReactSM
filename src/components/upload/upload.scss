@@ -1,0 +1,77 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.upload__container .upload__field {
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:20px;
+  margin-bottom:40px;
+  display:flex;
+}
+
+.upload__container .upload__field .upload__field__label label {
+  color:var(--nitro-form-blue-dark-2-90);
+  background:0 0;
+  border:none;
+  outline:none;
+  margin-top:0;
+  padding:0;
+  font-size:.875rem;
+  font-weight:500;
+  display:block;
+}
+
+.upload__container .upload__field .upload__field__label .upload__field__subtext {
+  color:var(--nitro-form-grey-black);
+  padding-top:5px;
+  font-family:SC Prosper Sans Light;
+  font-size:.875rem;
+  line-height:20px;
+}
+
+.upload__container .upload__field .upload__template {
+  justify-content:space-between;
+  width:430px;
+  padding-left:0;
+  padding-right:0;
+}
+
+.upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__uploadTextGroup .nitro-ui__FileUpload-module__primaryText .upload__blue {
+  color:var(--nitro-form-sc-blue);
+}
+
+.upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__uploadTextGroup .nitro-ui__FileUpload-module__primaryText .upload__grey {
+  color:var(--nitro-form-sc-grey);
+}
+
+.upload__container .upload__field .upload__template .nitro-ui__InlineFeedback-module__inlineFeedbackContainer {
+  margin-top:.5rem;
+}
+
+.upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__fileUpload {
+  width:430px;
+}
+
+.upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__fileUpload .nitro-ui__FileUpload-module__uploadZone {
+  justify-content:initial;
+}
+
+@media (width<=1023.98px) {
+  .upload__container .upload__field {
+    flex-wrap:wrap;
+  }
+
+  .upload__container .upload__field .upload__field__label,.upload__container .upload__field .upload__template,.upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__fileUpload {
+    width:100%;
+  }
+}
+
+@media (width>=1440px) {
+  .upload__container .upload__field .upload__template {
+    width:685px!important;
+  }
+
+  .upload__container .upload__field .upload__template .nitro-ui__FileUpload-module__fileUpload {
+    width:685px;
+  }
+}

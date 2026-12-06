@@ -1,0 +1,61 @@
+{
+  "terms": [
+    [
+      {
+        "termName": "Regulatory Compliance Statement (the \"Statement\")",
+        "className": "tnc-rcs",
+        "termContent": [
+          "<div><b>1. Disclosure of Information</b></div>",
+          "<div>Standard Chartered PLC and its Affiliates (the <b>\"Group\"</b>, <b>\"we\"</b>, <b>\"us\"</b> or <b>\"our\"</b>, and each a <b>\"Bank Member\"</b>) need to collect, use, analyse, share and process Client Information to:</div>",
+          "<ul><li>(i) operate effectively, efficiently and securely in facilitating transactions and providing products and services to you;</li><li>(ii) improve our processes and operations by better understanding you and your business; and</li><li>(iii) comply with Laws and requests from Authorities.</li></ul>",
+          "<div>In accordance with the above, we will keep Client Information confidential, except that we may disclose such Client Information, subject to applicable Laws in the jurisdiction(s) where you have a relationship with us:</div>",
+          "<ul><li>(i) to any Bank Member, including their agents;</li><li>(ii) to any Bank Member's professional advisors, insurers, insurance brokers, partners, market infrastructure providers or service providers (such as operational, administrative, data processing and technology service providers), including anyone engaged or partnered with to analyse and facilitate improvements or enhancements in the Group's operations or provision of products and services across multiple jurisdictions, who are under a duty of confidentiality; or</li><li>(iii) as required by Law or requested by any Authority.</li></ul>",
+          "<div><b>Definitions</b></div>",
+          "<ul><li><b>\"Affiliate\"</b> means, in relation to a company, any of its subsidiaries, holding companies or any other subsidiary of any such holding company and (where applicable) any representative and branch office in any jurisdiction.</li><li><b>\"Authority\"</b> means government, quasi-government, administrative, regulatory or supervisory body or authority or court or tribunal having jurisdiction over any Bank Member whether within or outside your jurisdiction and whether or not that Bank Member has a relationship with you.</li><li><b>\"Client Information\"</b> means information provided by or relating to you that we receive in the course of our banking relationship with you.</li><li><b>\"Law\"</b> means any law, regulation, rule, directive, order, request, guideline, sanction, embargo and restriction of or agreement with any Authority.</li></ul>",
+          "<div><b>2. Privacy</b></div>",
+          "<div>Client Information may include Personal Data of your Data Subjects. You are responsible for ensuring that the collection and provision of Personal Data you provide to us is conducted in accordance with applicable Laws.</div>",
+          "<div>Our Privacy Notice outlines how the Group processes Personal Data. You will ensure that your Data Subjects are aware of our Privacy Notice and that they acknowledge, or (where required) agree, to the processing and sharing of their Personal Data as described in the Privacy Notice.</div>",
+          "<div><b>Definitions</b></div>",
+          "<ul><li><b>\"Data Subject\"</b> means an individual whose Personal Data we receive in the course of our banking relationship with you, including your direct and indirect beneficial owners, directors, officers, employees, agents and authorised persons.</li><li><b>\"Personal Data\"</b> means data that, by itself or together with other information, identifies, or is otherwise about, an individual.</li></ul>",
+          "<div><b>3. Compliance with Laws</b></div>",
+          "<div>The Group is committed to complying with Laws (including those related to environmental, social and corporate governance issues, financial crime compliance, anti-money laundering and anti-bribery and corruption) in all jurisdictions in which the Group operates and the Group will not be obliged to do anything if by doing so it would or might cause the Group to breach any applicable Law.</div>",
+          "<div>As the Group's ability to comply with Laws is directly linked to the conduct of our clients, we require you to comply with all applicable Laws, and conduct your business in a manner which will not place yourself or the Group in breach of all applicable Laws.</div>",
+          "<div>If you become aware of any breach, or any action, investigation or proceeding brought against you or your subsidiaries with respect to any breach of any applicable Law in connection with our provision of products and services to you or any matter set out in this Statement, you will notify us promptly (unless prohibited by Law to do so).</div>",
+          "<div><b>4. Sanctions</b></div>",
+          "<div>The Group is obliged to comply with sanctions Laws (<b>\"Sanctions\"</b>). Any breach of Sanctions may have a serious impact on our reputation, franchise, regulatory relationships and could impair the Group's ability to provide products and services to and enter into transactions with clients.</div>",
+          "<div>As the Group's ability to comply with Sanctions is directly linked to the conduct of our clients, you confirm and will ensure that:</div>",
+          "<ul><li>(i) you and your subsidiaries are not targets or the subject of Sanctions; and</li><li>(ii) no product, service or transaction (or proceeds of the same) involving a Bank Member has or will be utilised for the benefit of any person that is a target or subject of Sanctions or in any manner that would result in you or your subsidiaries or any Bank Member being in breach of any applicable Sanctions or becoming a target or subject of Sanctions.</li></ul>",
+          "<div>We reserve the right to not provide any product or service or process any transaction if by doing so it may cause us to breach the Group's Sanctions policy.</div>",
+          "<div><b>5. Tax Information Compliance</b></div>",
+          "<div>The Group has obligations under various tax information reporting Laws (such as the Foreign Account Tax Compliance Act) to collect information from our clients, report information to Authorities and withhold tax from payments to clients in certain circumstances.</div>",
+          "<div>We may require you or your Data Subjects to provide documents and information for the purposes of establishing your tax status and that of your Data Subjects. You will promptly inform us of any changes to such documents and information or change in circumstances that may indicate a change in your tax status or that of your Data Subjects.</div>",
+          "<div>If you or your Data Subjects do not provide documents or information when we request it, we may make our own decision about your tax status and treat you accordingly.</div>",
+          "<div>We may be required to withhold taxes from payments made to you for onward remittance to applicable Authorities.</div>",
+          "<div><b>6. Client Classification</b></div>",
+          "<div>From time to time, we may request and obtain information from you and/or third-party or public sources, to determine your regulatory classifications (or that of the funds that you manage) under applicable Laws. These classifications will be notified to you and used by us to comply with our obligations including reporting, business conduct, margin and collateral, and other requirements under applicable Laws.</div>",
+          "<div>You will inform us immediately and in any event prior to entering into any transaction with us if any regulatory classification that we have previously notified you of or information (including contact details) that we have about you and/or the funds that you manage is known by you to be inaccurate or incomplete.</div>",
+          "<div>Unless we receive notification otherwise, you shall be deemed to have:</div>",
+          "<ul><li>(i) confirmed such regulatory classifications and that the information that we have about you and/or the funds that you manage is complete and accurate; and</li><li>(ii) agreed and consented to the Group reporting your derivative transactions with us to any Authority (including trade repository(ies)).</li></ul>",
+          "<div><b>7. Provision of Information</b></div>",
+          "<div>You agree to (or will procure that your Affiliates and Data Subjects) provide such documents and information as we may reasonably request in relation to matters covered by this Statement. You will promptly inform us of any changes to documents and information provided to us so that they are up to date, accurate and complete.</div>",
+          "<div><b>8. Sustainability</b></div>",
+          "<div>We maintain various position statements on sustainability which form part of our environmental and social risk management framework. All products and services will be provided by the Group in accordance with these position statements.</div>",
+          "<div>To address any concerns raised about an actual or potential adverse environmental or social impact in connection with financial services provided by the Group, we may disclose to others the fact that you have or had a relationship with us. We will endeavour to notify you in advance of such disclosure where legally permitted to do so.</div>",
+          "<div><b>9. Resolution</b></div>",
+          "<div>We are subject to Laws that provide certain Authorities with tools designed to allow them to manage a financial institution's failure in an orderly manner. If you have a relationship with Standard Chartered Bank or any of its branches, then the Regulatory Compliance Statement - Schedule: UK Contractual Recognition of Bail-in and Stays may be applicable.</div>",
+          "<div><b>10. Termination and Suspension</b></div>",
+          "<div>We may suspend a transaction or service or terminate a transaction, service or our relationship with you if:</div>",
+          "<ul><li>(i) you breach any applicable Law or contravene any matter set out in this Statement; or</li><li>(ii) by executing the transaction, providing the products and services or continuing our relationship with you, it will cause us to breach any applicable Law or contravene any matter set out in this Statement.</li></ul>",
+          "<div><b>11. Product Documents</b></div>",
+          "<div>This Statement shall form part of any specific legal documentation governing a product, service or transaction that you enter into with us (<b>\"Product Documents\"</b>).</div>",
+          "<div>In relation to any product, service or transaction under a Product Document, the relevant terms of such Product Document will prevail to the extent they are in addition to or inconsistent with this Statement.</div>",
+          "<div><b>12. Communication and Updates</b></div>",
+          "<div>You consent to receiving this Statement and any other information relevant to you through various methods, including letter, email or our website (irrespective of such information being personally addressed to you). Please read any such information carefully. Should you have any questions, we recommend that you seek independent legal and/or financial advice.</div>",
+          "<div>The most current version of this Statement (including translations) is available on our website. We may also provide other important regulatory information in relation to this Statement on our website or on any other website as notified by us.</div>",
+          "<div>Where you have a Financial Markets relationship with the Group, information on the regulatory standards we adhere to and how it may affect you can be found on our website.</div>",
+          "<div>We reserve the right to amend this Statement and any other important regulatory information provided to you on our website(s). We recommend that you regularly review the information on our website(s) as it may be updated from time to time. These updates shall apply to our relationship going forward and automatically.</div>"
+        ]
+      }
+    ]
+  ]
+}

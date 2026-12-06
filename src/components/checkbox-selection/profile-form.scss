@@ -1,0 +1,121 @@
+/* Reconstructed from _bundles/index-CITt2xjf.css */
+
+.error-message {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  margin-left:calc(35% + 20px);
+  padding-left:20px;
+  font-size:.875rem;
+  position:relative;
+}
+
+.profile-form-container .profile-form-delete {
+  cursor:pointer;
+  font:inherit;
+  color:#d50000;
+  background:0 0;
+  border:none;
+  align-items:center;
+  gap:5px;
+  padding:0;
+  font-size:14px;
+  line-height:16px;
+  display:flex;
+  position:relative;
+  top:0;
+  right:0;
+}
+
+.profile-form-container .profile-form {
+  margin-bottom:40px;
+}
+
+.profile-form-container .profile-form:first-child .profile-form-field {
+  padding-top:40px;
+}
+
+.profile-form-container .profile-form:last-child .profile-form-field {
+  justify-content:end;
+}
+
+.profile-form-container .profile-form:last-child .profile-form-field button {
+  width:430px;
+}
+
+.profile-form-container .profile-form .profile-form-field {
+  width:100%;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper:has(.smart-date-picker) {
+  width:100%;
+}
+
+.profile-form-container .profile-form .profile-form-field,.profile-form-container .profile-form .profile-form-header {
+  justify-content:space-between;
+  gap:20px;
+  display:flex;
+}
+
+.profile-form-container .profile-form .profile-form-field label,.profile-form-container .profile-form .profile-form-header label {
+  color:var(--nitro-form-blue-dark-2-90);
+  background:0 0;
+  border:none;
+  outline:none;
+  width:35%;
+  margin-top:0;
+  padding:.6rem 0 0;
+  font-size:.875rem;
+  font-weight:500;
+  display:block;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper,.profile-form-container .profile-form .profile-form-header .profile-form-field-wrapper {
+  flex-direction:column;
+  width:430px;
+  display:flex;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper .selection,.profile-form-container .profile-form .profile-form-header .profile-form-field-wrapper .selection {
+  margin-bottom:0;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper .selection .selection-container .selection-right-content,.profile-form-container .profile-form .profile-form-header .profile-form-field-wrapper .selection .selection-container .selection-right-content {
+  width:100%;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper .address-component .nitro-ui__BasicInput-module__container,.profile-form-container .profile-form .profile-form-header .profile-form-field-wrapper .address-component .nitro-ui__BasicInput-module__container {
+  height:auto;
+  padding:20px 0;
+}
+
+.profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper .text,.profile-form-container .profile-form .profile-form-header .profile-form-field-wrapper .text {
+  margin-bottom:0;
+}
+
+.profile-form-container .profile-form .error-message {
+  color:var(--nitro-form-error-red-70-base);
+  margin-top:16px;
+  margin-left:calc(35% + 20px);
+  padding-left:12px;
+  font-size:.875rem;
+  position:relative;
+}
+
+.profile-form-container .profile-form .selection .selection-container .nitro-ui__Select-module__select {
+  width:100%!important;
+}
+
+@media (width<=1023.98px) {
+  .checkbox .checkbox-container .checkbox__group--director .profile-form-container .profile-form .profile-form-field label {
+    margin:0;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .profile-form-container .profile-form .profile-form-field {
+    flex-direction:column;
+    gap:0;
+  }
+
+  .checkbox .checkbox-container .checkbox__group--director .profile-form-container .profile-form .profile-form-field .profile-form-field-wrapper,.checkbox .checkbox-container .checkbox__group--director .profile-form-container .profile-form:last-child .profile-form-field button {
+    width:100%;
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "sc-nitro-ui-web",
+  "version": "3.18.0-beta.13514971.20260713.11",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./dist/global.css": "./dist/global.css"
+  }
+}
