@@ -16,7 +16,7 @@ description: >-
 
 2. **Endpoint Builder (`src/services/submit-service.ts`)**:
    - `submitApiHandler` reads `appRefNo` from `state.stages` and tokens from `state.token`.
-   - Builds the URL from `config/.env.sit` (`VITE_BASE_URL` + stage path env vars).
+   - Builds the URL from `config/environments/.env.<mode>` (`VITE_BASE_URL` + stage path env vars).
    - Attaches `Authorization: Bearer <accessToken>` and refresh token headers.
    - Uses `POST` by default; `GET` for `GST_GET_LIST`, `DIRECTOR`, and `DOCUMENT_UPLOAD`.
 

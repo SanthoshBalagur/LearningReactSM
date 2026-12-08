@@ -11,8 +11,8 @@ This is a React 19 + TypeScript + Vite multi-stage SME CASA onboarding app using
 
 ## Key Commands
 
-- `yarn start` — Run dev server (`vite --mode sit`)
-- `yarn build` — Type-check and build (`tsc -b && vite build --mode sit`)
+- `yarn start` — Run dev server (`vite --mode <env>`)
+- `yarn build` — Type-check and build (`tsc -b && vite build --mode <env>`)
 - `yarn lint` — Run ESLint (`eslint .`)
 - `yarn test:run` — Run Vitest unit tests once
 
